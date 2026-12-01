@@ -43,13 +43,13 @@ Kurátor dat je povinen poskytnout IT specialistovi a Správci katalogu otevřen
 
 ### Správce katalogu otevřených dat zodpovídá za:
 * formální kontrolu a správu katalogizačních záznamů (metadat);
-* vkládání katalogizačních záznamů a příp. i datových souborů do Národního katalogu otevřených dat;
+* vkládání katalogizačních záznamů a příp. i datových souborů do Národního katalogu dat;
 * správu katalogizačních záznamů v Národním katalogu otevřených dat.
 
 V případě, že bude v organizaci implementován i lokální katalog otevřených dat, Správce katalogu otevřených dat dále zodpovídá za:
 * zajištění výběru softwarového nástroje pro lokální katalog otevřených dat;
 * zajištění implementace lokálního katalogu otevřených dat;
-* registraci lokálního katalogu v Národním katalogu otevřených dat;
+* registraci lokálního katalogu v Národním katalogu dat;
 * archivaci katalogizačních záznamů a dat uložených v lokálním katalogu otevřených dat.
   
 ### IT specialista zodpovídá za:

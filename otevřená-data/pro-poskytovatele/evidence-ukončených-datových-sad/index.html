@@ -1,0 +1,92 @@
+---
+layout: contained
+detail: true
+title: Evidence ukončených datových sad a práce s historickými daty
+ref: OpenDataHistorická
+lang: cs
+---
+<style>
+    p {
+      margin-top: 1em;
+      margin-bottom: 1em;
+    }
+</style>
+
+
+<p><b>Poskytovatelé otevřených dat v praxi běžně řeší situace, kdy se datová sada přestane aktualizovat, je nahrazena jinou datovou sadou nebo dlouhodobě narůstá do nepraktických rozměrů. Tento metodický pokyn shrnuje, jak k těmto scénářům přistupovat v souladu s Otevřenou formální normou (OFN) pro datové sady otevřených dat (DCAT-AP-CZ), a vyjasňuje hranici mezi technickými požadavky na metadata a publikačním rozhodnutím poskytovatele.</b></p>
+
+<gov-spacer size="m"></gov-spacer>
+
+<h2>Rámec OFN DCAT-AP-CZ a role poskytovatele</h2>
+
+<p>Při nastavování interních pravidel správy datových sad je zásadní vycházet z toho, co OFN skutečně upravuje:</p>
+
+<gov-stepper size="m">
+  <gov-stepper-item color="primary">
+    <p slot="headline">OFN řeší technickou podobu metadat, nikoliv správu dat</p>
+    <p slot="content">Norma definuje strukturu a náležitosti katalogizačního záznamu. Archivaci, verzování, časový rozsah ani dělení datových sad neupravuje.</p>
+  </gov-stepper-item>
+  <gov-stepper-item color="primary">
+    <p slot="headline">Neexistuje jeden univerzální postup</p>
+    <p slot="content">Žádný přístup nelze plošně nařídit všem poskytovatelům. Zvolené řešení by mělo vycházet z technických a provozních možností poskytovatele, povahy konkrétní datové sady a potřeb jejích uživatelů.</p>
+  </gov-stepper-item>
+</gov-stepper>
+
+<gov-spacer size="m"></gov-spacer>
+
+<h2>Katalogizace ukončených a nahrazených datových sad</h2>
+
+<p>V praxi nastávají situace, kdy je datová sada definitivně ukončena (například kvůli změně metodiky sběru dat) nebo kdy je jedna či více původních datových sad nahrazena novou. Z pohledu katalogizace jde v obou případech o datovou sadu, která již nebude dále aktualizována.</p>
+
+<gov-stepper size="m">
+  <gov-stepper-item color="primary">
+    <p slot="headline">Nastavení periodicity aktualizace (<code>dcterms:accrualPeriodicity</code>)</p>
+    <p slot="content">
+      U datové sady, jejíž aktualizace byla s konečnou platností ukončena, zvolte v metadatovém záznamu z evropského řízeného slovníku frekvencí jednu z následujících hodnot:<br>
+      <strong>„nikdy“:</strong> <a href="https://op.europa.eu/cs/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/frequency/NEVER"><code>https://op.europa.eu/cs/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/frequency/NEVER</code></a><br>
+      <strong>„neplánuje se“:</strong> <a href="https://op.europa.eu/cs/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/frequency/NOT_PLANNED"><code>https://op.europa.eu/cs/web/eu-vocabularies/concept/-/resource?uri=http://publications.europa.eu/resource/authority/frequency/NOT_PLANNED</code></a>
+    </p>
+  </gov-stepper-item>
+  <gov-stepper-item color="primary">
+    <p slot="headline">Absence strojového vyjádření vazeb a statusů</p>
+    <p slot="content">Aktuální verze OFN DCAT-AP-CZ nedefinuje doporučený postup ani konkrétní vlastnost pro strojové vyjádření nahrazení datové sady (např. pomocí vlastností <code>dct:isReplacedBy</code> či <code>dct:replaces</code>). Český profil rovněž neobsahuje doporučený status pro označení zastaralé či ukončené datové sady (ekvivalent stavů <em>deprecated</em> nebo <em>discontinued</em>).</p>
+  </gov-stepper-item>
+  <gov-stepper-item color="primary">
+    <p slot="headline">Komunikace vůči uživatelům</p>
+    <p slot="content">Jednotný formální postup pro oznamování zastaralosti není stanoven, mimo jiné proto, že samotné vymezení pojmů „zastaralá“ a „ukončená“ datová sada se u jednotlivých poskytovatelů liší. Způsob předání této informace uživatelům je proto na uvážení poskytovatele. <strong>Doporučujeme uvést informaci o ukončení aktualizace a případný odkaz na nástupnickou datovou sadu srozumitelně v názvu, popisu datové sady nebo v její dokumentaci.</strong></p>
+  </gov-stepper-item>
+</gov-stepper>
+
+<gov-spacer size="m"></gov-spacer>
+
+<h2>Dělení dlouhodobých řad na klouzavé období a historický archiv</h2>
+
+<p>U dlouhodobě publikovaných datových sad může kompletní historická řada v jednom souboru neúměrně narůstat, zatímco většina uživatelů pracuje pouze s nedávným obdobím (například s posledními pěti lety).</p>
+
+<gov-stepper size="m">
+  <gov-stepper-item color="primary">
+    <p slot="headline">Oddělení aktuálních a historických dat je přípustné</p>
+    <p slot="content">Ačkoliv OFN pravidla pro časový rozsah či dělení datových sad nestanovuje, rozdělení dat na aktuální datovou sadu s definovaným klouzavým obdobím (např. posledních 5 let) a samostatnou historickou datovou sadu (případně sérii datových sad) je z pohledu otevřených dat v pořádku a v praxi velmi účelné.</p>
+  </gov-stepper-item>
+  <gov-stepper-item color="primary">
+    <p slot="headline">Srozumitelnost v dokumentaci</p>
+    <p slot="content">Aby nedocházelo k matení uživatelů při průběžném odmazávání nejstarších záznamů z aktuální sady, <strong>je klíčové mechanismus klouzavého okna i způsob ukládání starších dat do historického archivu jasně popsat v dokumentaci datové sady.</strong></p>
+  </gov-stepper-item>
+</gov-stepper>
+
+<gov-spacer size="m"></gov-spacer>
+
+<h2>Rozsah publikované historie a princip „open data by default“</h2>
+
+<p>Kurátoři dat často řeší otázku, zda musí udržovat veřejně dostupná všechna historická období dané datové sady.</p>
+
+<gov-stepper size="m">
+  <gov-stepper-item color="primary">
+    <p slot="headline">Rozsah historie je rozhodnutím poskytovatele</p>
+    <p slot="content">Z OFN DCAT-AP-CZ ani ze souvisejících pravidel přímá povinnost uchovávat a publikovat veškerou historii nevyplývá. Určení rozsahu veřejně dostupné historie je proto publikačním rozhodnutím poskytovatele.</p>
+  </gov-stepper-item>
+  <gov-stepper-item color="primary">
+    <p slot="headline">Zohlednění principu <em>open data by default</em></p>
+    <p slot="content">Při rozhodování o rozsahu zveřejněné historie je však nutné respektovat princip <em>open data by default</em> (otevřenost jako výchozí stav). <strong>Pokud konkrétní historická data nejsou podle příslušné legislativy neveřejná, měla by zůstat publikována jako otevřená data.</strong></p>
+  </gov-stepper-item>
+</gov-stepper>

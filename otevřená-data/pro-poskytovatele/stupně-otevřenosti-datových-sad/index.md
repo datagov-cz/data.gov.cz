@@ -137,7 +137,7 @@ Směrnice INSPIRE nepřináší nové standardizační postupy. Využívá stáv
 
 1. Přístupná jako datové soubory ve strojově čitelném a otevřeném formátu **s úplným a aktuálním obsahem databáze nebo agregovanou statistikou**
 2. Opatřená neomezujícími podmínkami užití
-3. Evidovaná v Národním katalogu otevřených dat (NKOD) jako přímé odkazy na datové soubory nebo datové služby
+3. Evidovaná v Národním katalogu dat (NKD) jako přímé odkazy na datové soubory nebo datové služby
 4. Opatřená dokumentací
 5. Dostupná ke stažení bez technických překážek (registrace, omezení počtu přístupů, CAPTCHA, apod.)
 6. Připravena s cílem co nejsnazšího strojového zpracování programátory apod.

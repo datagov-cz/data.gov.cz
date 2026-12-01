@@ -6,7 +6,7 @@ lang: cs
 ---
 
 Proces otevírání dat začíná vedení rozhodnutím, které zavazuje daný orgán veřejné správy k publikaci otevřených dat.
-Pokud je nutné vedení přesvědčit o smysluplnosti otevírání dat, lze argumentovat seznamem veřejných institucí, které již otevřená data publikují v [Národním katalogu otevřených dat](https://data.gov.cz/poskytovatelé). Dále je možné argumentovat následujícími přínosy.
+Pokud je nutné vedení přesvědčit o smysluplnosti otevírání dat, lze argumentovat seznamem veřejných institucí, které již otevřená data publikují v [Národním katalogu dat](https://data.gov.cz/poskytovatelé). Dále je možné argumentovat následujícími přínosy.
 
 ## Přínosy pro poskytovatele dat
 * **snížení počtu dotazů dle zák. č. 106/1999 Sb.,** - zveřejněním otevřených dat se může výrazně snížit počet žádostí dle zák. č. 106/1999 Sb. a tím se výrazně ulehčí poskytovatelům dat,

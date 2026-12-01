@@ -105,11 +105,20 @@ Otevírání dat je proces, který nezahrnuje pouze zveřejnění několika vybr
     </gov-tile>
     </gov-grid-item>
     <gov-grid-item col-span="12" col-span-sm="6" col-span-lg="3" role="listitem">
-    <gov-tile title="Vše o HVDs" href="https://data.gov.cz/články/vše-co-jste-chtěli-vědět-o-hvd" size="l">
+    <gov-tile title="Jak na dynamická data" href="https://data.gov.cz/články/jak-na-dynamická-data" size="l">
         <h3 slot="title">Jak na dynamická data?</h3>
         <p>
             Dynamická data podléhají průběžné aktualizaci nebo aktualizaci v reálném čase, zejména z důvodu jejich významné proměnlivosti nebo rychlého zastarávání. Rozhodovací strom poskytovatelům  pomůže rychle a snadno zjistit, zda se povinnost publikace týká právě jejich dat. 
         </p>
     </gov-tile>
     </gov-grid-item>
+        <gov-grid-item col-span="12" col-span-sm="6" col-span-lg="3" role="listitem">
+    <gov-tile title="Evidence ukončených datových sad a práce s historickými daty" href="evidence-ukončených-datových-sad" size="l">
+        <h3 slot="title">Evidence ukončených datových sad a práce s historickými daty</h3>
+        <p>
+        Pokyn shrnuje, jak v souladu s OFN DCAT-AP-CZ evidovat ukončené či nahrazené datové sady a nakládat s historickými daty. Zároveň vyjasňuje hranici mezi požadavky na metadata a publikačním rozhodnutím poskytovatele.
+        </p>
+    </gov-tile>
+    </gov-grid-item>
+
 </gov-grid>

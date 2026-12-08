@@ -37,7 +37,7 @@ Jazyk závisí na datovém formátu, který byl zvolen pro vyjádření distribu
 
 * V případě formátu CSV je nutno schéma vyjádřit dle webového standardu [CSV on the Web](https://www.w3.org/TR/tabular-metadata/).
 * V případě formátu XML je nutno schéma vyjádřit v jazyku [XML Schema](https://www.w3.org/XML/Schema).
-* V případě formátu JSON je nutno schéma vyjádřit v jazyku [JSON Schema](https://json-schema.org) a validovat pomocí validátoru, např. [https://tryjsonschematypes.appspot.com/#validate](ttps://tryjsonschematypes.appspot.com/#validate) či [https://www.jsonschemavalidator.net/](https://www.jsonschemavalidator.net/).
+* V případě formátu JSON je nutno schéma vyjádřit v jazyku [JSON Schema](https://json-schema.org) a validovat pomocí validátoru, např. [https://tryjsonschematypes.appspot.com/#validate](https://tryjsonschematypes.appspot.com/#validate) či [https://www.jsonschemavalidator.net/](https://www.jsonschemavalidator.net/).
 
 Při návrhu datových schémat dodržujte následující pravidla: 
 * Pro primitivní datové typy používejte datové typy jazyka XML Schema (i v případě CSV a JSON souborů).
@@ -177,7 +177,7 @@ Zatímco však ve světě tabulkových či XML dat popisuje datové schéma stri
 Konkrétně definuje třídy a vlastnosti, které lze v RDF distribucích datových sad použít.
 
 ### Standardy pro vyjádření a zápis ontologií
-Standardem pro zápis ontologií jsou jazyky RDF Schema ([RDFS](ttp://www.w3.org/TR/rdf-schema/)) a Web Ontology Language ([OWL]( http://www.w3.org/TR/owl)). 
+Standardem pro zápis ontologií jsou jazyky RDF Schema ([RDFS](http://www.w3.org/TR/rdf-schema/)) a Web Ontology Language ([OWL]( http://www.w3.org/TR/owl)). 
 Oba jazyky přepokládají ontologii reprezentovanou v datovém modelu RDF a umožňují využít pro zápis ontologie libovolný formát pro zápis RDF datového modelu (viz [Otevřená formální norma pro Propojená data](https://ofn.gov.cz/propojená-data/)).
 
 ### Standardy pro tvorbu ontologií

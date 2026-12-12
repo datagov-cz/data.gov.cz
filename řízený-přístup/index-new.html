@@ -35,11 +35,11 @@ lang: cs
 
 
 <gov-grid gap="l" class="gov-card-grid">
-    <gov-grid-item >
+    <gov-grid-item col-span="12" col-span-sm="6" col-span-lg="4" role="listitem">
         <article>
             <gov-card>
-                  <gov-icon type="complex" name="database-lock" slot="icon" style="height: 100%;"></gov-icon>
-
+                  <gov-icon type="components" name="database-lock" slot="icon" style="height: 100%;"></gov-icon>
+                <i class="bi bi-bar-chart"></i>
                 <gov-flex gap="s" direction="column">
                     <header>
                         <gov-flex gap="s" direction="column">
@@ -52,10 +52,10 @@ lang: cs
         </article>
     </gov-grid-item>
 
-    <gov-grid-item >
+    <gov-grid-item col-span="12" col-span-sm="6" col-span-lg="4" role="listitem">
         <article>
             <gov-card>
-                  <gov-icon type="complex" name="bar-chart" slot="icon" style="height: 100%;"></gov-icon>
+                  <gov-icon type="components" name="bar-chart" slot="icon" style="height: 100%;"></gov-icon>
               
                 <gov-flex gap="s" direction="column">
                     <header>
@@ -69,10 +69,10 @@ lang: cs
         </article>
     </gov-grid-item>
 
-    <gov-grid-item>
+    <gov-grid-item col-span="12" col-span-sm="6" col-span-lg="4" role="listitem">
         <article>
             <gov-card>
-                  <gov-icon type="complex" name="shield-check" slot="icon" style="height: 100%;"></gov-icon>
+                  <gov-icon type="components" name="shield-check" slot="icon" style="height: 100%;"></gov-icon>
                 <gov-flex gap="s" direction="column">
                     <header>
                         <gov-flex gap="s" direction="column">
@@ -91,8 +91,9 @@ lang: cs
 
 <gov-container>
     <gov-card direction="horizontal" accessible-label="Předběžná informace">
-<h2 style="margin-top: 0px; font-weight: bold;"> Co je dobré vědět před podáním žádosti o řízený přístup</h2>
-
+                  <header>
+<h2 style="margin-top: 0px;"> Co je dobré vědět před podáním žádosti o řízený přístup</h2>
+                  </header>
 <gov-stepper size="m">
   <gov-stepper-item color="primary">
     <p slot="headline">Využijte předběžnou informaci</p>
@@ -116,7 +117,6 @@ lang: cs
     </gov-card>
 </gov-container>
 
-<gov-spacer size="m"></gov-spacer>
 
 
 

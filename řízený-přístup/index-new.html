@@ -13,7 +13,6 @@ lang: cs
 
     gov-stepper p {
     margin-top: 0;
-    margin-bottom: 0;
   }
 </style>
 
@@ -91,7 +90,9 @@ lang: cs
 <gov-spacer size="m"></gov-spacer>
 
 
-<h2>Co je dobré vědět před podáním žádosti o řízený přístup</h2>
+<gov-container>
+    <gov-card direction="horizontal" accessible-label="Předběžná informace">
+<h2 style="margin-top: 0;">Co je dobré vědět před podáním žádosti o řízený přístup</h2>
 
 <gov-stepper size="m">
   <gov-stepper-item color="primary">
@@ -113,7 +114,8 @@ lang: cs
 </gov-stepper>
 
 <gov-button href="" color="primary" size="m" type="solid">Požádat o předběžnou informaci</gov-button>
-
+    </gov-card>
+</gov-container>
 
 <gov-spacer size="m"></gov-spacer>
 
@@ -121,7 +123,7 @@ lang: cs
 
 <gov-container>
   <gov-card direction="horizontal" accessible-label="Jak požádat o řízený přístup krok za krokem">
-    <h2>Jak požádat o řízený přístup krok za krokem</h2>
+    <h2 style="margin-top: 0;">Jak požádat o řízený přístup krok za krokem</h2>
         <p>Celý proces od ověření dat po jejich zpřístupnění probíhá elektronicky. </p>
 
         <gov-stepper size="l">

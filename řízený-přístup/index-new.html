@@ -29,13 +29,27 @@ lang: cs
       <aside>
         <gov-flex direction="column" gap="m">
           <gov-card>
-            <h2 slot="headline">Obsah sekce</h2>
+            <h3 style="margin-top: 0;">Obsah sekce</h3>
             <nav aria-label="Obsah stránky">
               <ul class="gov-table-of-contents gov-list--plain">
                 <li>
-                  <a href="#nadpis0">Postup žádosti o řízený přístup krok za krokem</a>
+                  <a href="/řízený-přístup/index-new.html">Postup krok za krokem</a>
                 </li>
-                <!-- Další položky doplňte podle skutečných nadpisů na stránce -->
+                <li>
+                  <a href="/řízený-přístup/předběžná-informace/">Předběžná informace</a>
+                </li>
+                <li>
+                  <a href="/řízený-přístup/podmínky/">Podmínky řízeného přístupu</a>
+                </li>
+                <li>
+                  <a href="/řízený-přístup/poplatky-a-náklady/">Poplatky a náklady</a>
+                </li>
+                <li>
+                  <a href="/řízený-přístup/pro-úřady/">Pro úřady</a>
+                </li>
+                <li>
+                  <a href="/řízený-přístup/právní-rámec/">Právní rámec</a>
+                </li>
               </ul>
             </nav>
           </gov-card>
@@ -46,7 +60,7 @@ lang: cs
     <gov-layout-column class="gov-text-content">
       <main>
           <gov-card>
-           <h2 id="nadpis0" slot="headline">Postup žádosti o řízený přístup krok za krokem</h2>
+           <h3 style="margin-top: 0;">Postup krok za krokem</h3>
             <gov-stepper size="m">
               <gov-stepper-item color="primary">
                 <span slot="prefix">1</span>
@@ -98,9 +112,9 @@ lang: cs
             <gov-spacer size="m"></gov-spacer>
 
             <div class="gov-button-group">
-              <gov-button href="předběžná-informace/" color="primary" size="m" type="solid">Předběžná informace</gov-button>
-              <gov-button href="podmínky/" color="neutral" size="m" type="solid">Kompletní podmínky přístupu</gov-button>
-              <!-- <gov-button href="" color="secondary" size="m" type="solid">Žádost o řízený přístup</gov-button> -->
+              <gov-button href="/řízený-přístup/předběžná-informace/" color="primary" size="m" type="solid">Předběžná informace</gov-button>
+              <gov-button href="/řízený-přístup/podmínky/" color="neutral" size="m" type="solid">Kompletní podmínky přístupu</gov-button>
+              <gov-button href="" color="secondary" size="m" type="solid">Žádost o řízený přístup</gov-button>
             </div>
           </gov-card>
         </section>

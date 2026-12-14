@@ -18,330 +18,332 @@ lang: cs
 
 
 <gov-container id="main">
-<gov-layout type="aside" variant="left">
+  <gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
+    <h2 slot="headline" style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
+    <gov-spacer size="m"></gov-spacer>
+    <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
+  </gov-banner>
 
-  
-  <gov-layout-column>
-    <aside>
-      <gov-flex direction="column" gap="m">
-        <nav aria-label="Obsah stránky">
-          <ul class="gov-table-of-contents gov-list--plain">
-            <li>
-              <a href="#nadpis0">Article Heading H2</a>
-            </li>
-            <li>
-              <a href="#nadpis1">Article Heading H2</a>
-              <ul>
+  <gov-spacer size="m"></gov-spacer>
+
+  <gov-layout type="aside" variant="left">
+    <gov-layout-column>
+      <aside>
+        <gov-flex direction="column" gap="m">
+          <gov-card>
+            <h2 slot="headline">Obsah sekce</h2>
+            <nav aria-label="Obsah stránky">
+              <ul class="gov-table-of-contents gov-list--plain">
                 <li>
-                  <a href="#nadpis1-0">Article Heading H3</a>
+                  <a href="#nadpis0">Základní informace</a>
+                </li>
+                <li>
+                  <a href="#nadpis1">Kdo může přístup získat a k jakému účelu</a>
+                </li>
+                <li>
+                  <a href="#nadpis2">Zákonné podmínky</a>
+                </li>
+                <li>
+                  <a href="#nadpis3">Co přes řízený přístup získat nelze</a>
+                </li>
+                <li>
+                  <a href="#nadpis4">Formy zpřístupnění dat</a>
+                </li>
+                <li>
+                  <a href="#nadpis5">Popis záměru využití dat</a>
+                </li>
+                <li>
+                  <a href="#nadpis6">Podání žádosti o řízený přístup</a>
+                </li>
+                <li>
+                  <a href="#nadpis7">Posouzení žádosti, úhrada nákladů a rozhodnutí</a>
                   <ul>
                     <li>
-                      <a href="#nadpis1-0-0">Article Heading H4</a>
+                      <a href="#nadpis7-0">Posouzení žádosti</a>
+                    </li>
+                    <li>
+                      <a href="#nadpis7-1">Úhrada nákladů</a>
+                    </li>
+                    <li>
+                      <a href="#nadpis7-2">Rozhodnutí</a>
                     </li>
                   </ul>
                 </li>
                 <li>
-                  <a href="#nadpis1-1">Article Heading H3</a>
+                  <a href="#nadpis8">Příslušné subjekty</a>
                 </li>
               </ul>
-            </li>
-            <li>
-              <a href="#nadpis2">Article Heading H2</a>
-            </li>
-            <li>
-              <a href="#nadpis3">Article Heading H2</a>
-              <ul>
-                <li>
-                  <a href="#nadpis3-0">Article Heading H3</a>
-                </li>
-                <li>
-                  <a href="#nadpis3-1">Article Heading H3</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#nadpis4">Article Heading H2</a>
-            </li>
-          </ul>
-        </nav>
-      </gov-flex>
-    </aside>
-  </gov-layout-column>
+            </nav>
+          </gov-card>
+        </gov-flex>
+      </aside>
+    </gov-layout-column>
 
+    <gov-layout-column class="gov-text-content">
+      <main>
+        <gov-card>
+          <h2 id="nadpis0" slot="headline">Základní informace</h2>
 
-  <gov-layout-column class="gov-text-content">
-    <main>
-      <section class="gov-block" aria-labelledby="nadpis0">
+          <p>Řízený přístup k datům je zákonný institut zavedený evropským nařízením o správě dat (Data Governance Act – DGA, nařízení (EU) 2022/868) a českým zákonem č. 60/2026 Sb., o správě dat a o řízeném přístupu k datům.</p>
+          <p>Umožňuje oprávněným žadatelům získat za přísných bezpečnostních a účelových podmínek přístup k chráněným datům veřejného sektoru, která nelze volně zveřejnit jako otevřená data ani poskytnout na základě informační žádosti podle zákona č. 106/1999 Sb., protože obsahují osobní údaje, obchodní tajemství nebo jiné zákonem chráněné informace.</p>
+          <p>Na rozdíl od otevřených dat není řízený přístup nárokový a data nikdy nezískáte v té podobě, v jaké je úřad vede ve svém provozním informačním systému. Zpřístupněná data smíte využít výhradně ke schválenému účelu a platí přísný zákaz jakéhokoli pokusu o zpětnou identifikaci osob či neoprávněné propojování s jinými datovými zdroji. Porušení těchto povinností zákon sankcionuje pokutou až 10 milionů Kč, kterou lze uložit nejen organizaci, ale i jednotlivým pracovníkům s přístupem k datům.</p>
 
-   <h2 style="margin-top: 0;">Základní informace</h2>
+          <gov-spacer size="m"></gov-spacer>
 
-  <p>Řízený přístup k datům je zákonný institut zavedený evropským nařízením o správě dat (Data Governance Act – DGA, nařízení (EU) 2022/868) a českým zákonem č. 60/2026 Sb., o správě dat a o řízeném přístupu k datům.</p>
-  <p>Umožňuje oprávněným žadatelům získat za přísných bezpečnostních a účelových podmínek přístup k chráněným datům veřejného sektoru, která nelze volně zveřejnit jako otevřená data ani poskytnout na základě informační žádosti podle zákona č. 106/1999 Sb., protože obsahují osobní údaje, obchodní tajemství nebo jiné zákonem chráněné informace.</p>
-  <p>Na rozdíl od otevřených dat není řízený přístup nárokový a data nikdy nezískáte v té podobě, v jaké je úřad vede ve svém provozním informačním systému. Zpřístupněná data smíte využít výhradně ke schválenému účelu a platí přísný zákaz jakéhokoli pokusu o zpětnou identifikaci osob či neoprávněné propojování s jinými datovými zdroji. Porušení těchto povinností zákon sankcionuje pokutou až 10 milionů Kč, kterou lze uložit nejen organizaci, ale i jednotlivým pracovníkům s přístupem k datům.</p>
+          <gov-button href="" color="primary" size="m" type="solid">Žádost o řízený přístup</gov-button>
+        </gov-card>
 
-  <gov-spacer size="m"></gov-spacer>
+        <gov-card>
+          <h2 id="nadpis1" slot="headline">Kdo může přístup získat a k jakému účelu</h2>
+          <p>O řízený přístup může požádat fyzická nebo právnická osoba, která prokáže, že data využije pro jeden ze tří zákonem vymezených účelů. Těmito účely jsou:</p>
 
-  <gov-button href="" color="primary" size="m" type="solid">Žádost o řízený přístup</gov-button>
+          <gov-stepper size="m">
+            <gov-stepper-item color="primary">
+              <p slot="headline">Vědecký výzkum</p>
+            </gov-stepper-item>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Kontrola veřejné správy</p>
+            </gov-stepper-item>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Výuka a vzdělávání</p>
+            </gov-stepper-item>
+          </gov-stepper>
 
+          <p>Jakékoli jiné využití dat, například pro komerční účely nebo vývoj komerčních produktů, zákon nepřipouští.</p>
+          <p>Zvláštní režim platí pro státní úřady. Organizační složky státu mohou data v režimu řízeného přístupu získat také pro tvorbu a vyhodnocování veřejných politik, hodnocení dopadů regulace (RIA) nebo analýzu výkonu veřejné správy.</p>
+        </gov-card>
 
- </section>
-      <section class="gov-block" aria-labelledby="nadpis0">
+        <gov-card>
+          <h2 id="nadpis2" slot="headline">Zákonné podmínky</h2>
+          <p>Aby úřad vaší žádosti vyhověl, musíte splnit všechny podmínky stanovené zákonem. Projděte si před podáním žádosti následujících šest kontrolních kroků – pokud kterákoli podmínka chybí, úřad žádost zamítne.</p>
 
-  
-  <h2 style="margin-top: 0;">Kdo může přístup získat a k jakému účelu</h2>
-  <p>O řízený přístup může požádat fyzická nebo právnická osoba, která prokáže, že data využije pro jeden ze tří zákonem vymezených účelů. Těmito účely jsou:</p>
+          <gov-stepper size="m">
+            <gov-stepper-item color="primary" prefix="1">
+              <span slot="prefix">1</span>
+              <p slot="headline">Ověřte zákonný účel svého záměru</p>
+              <p slot="content">Data smíte využít výhradně pro vědecký výzkum, kontrolu veřejné správy nebo pro výuku a vzdělávání. Jakékoli jiné využití, například pro komerční účely nebo vývoj komerčních produktů, zákon nepřipouští.</p>
+            </gov-stepper-item>
 
-  <gov-stepper size="m">
-    <gov-stepper-item color="primary">
-      <p slot="headline">Vědecký výzkum</p>
-    </gov-stepper-item>
-    <gov-stepper-item color="primary">
-      <p slot="headline">Kontrola veřejné správy</p>
-    </gov-stepper-item>
-    <gov-stepper-item color="primary">
-      <p slot="headline">Výuka a vzdělávání</p>
-    </gov-stepper-item>
-  </gov-stepper>
+            <gov-stepper-item color="primary" prefix="2">
+              <span slot="prefix">2</span>
+              <p slot="headline">Zkontrolujte, zda data nespadají do zákonných výluk</p>
+              <p slot="content">Požadovaná data musí být vedena v informačním systému veřejné správy, na který se zákon vztahuje (nejde například o systémy obcí, krajů či bezpečnostních sborů). Zároveň nesmí jít o vyloučené kategorie údajů, jako jsou biometrické údaje nebo údaje o poloze osob a vozidel.</p>
+            </gov-stepper-item>
 
-  <p>Jakékoli jiné využití dat, například pro komerční účely nebo vývoj komerčních produktů, zákon nepřipouští.</p>
-  <p>Zvláštní režim platí pro státní úřady. Organizační složky státu mohou data v režimu řízeného přístupu získat také pro tvorbu a vyhodnocování veřejných politik, hodnocení dopadů regulace (RIA) nebo analýzu výkonu veřejné správy.</p>
- </section>
-      <section class="gov-block" aria-labelledby="nadpis0">m"> 
-  <h2 style="margin-top: 0;">Zákonné podmínky</h2>
-  <p>Aby úřad vaší žádosti vyhověl, musíte splnit všechny podmínky stanovené zákonem. Projděte si před podáním žádosti následujících šest kontrolních kroků – pokud kterákoli podmínka chybí, úřad žádost zamítne.</p>
+            <gov-stepper-item color="primary" prefix="3">
+              <span slot="prefix">3</span>
+              <p slot="headline">Vymezte pouze nezbytný rozsah a vhodnou formu dat</p>
+              <p slot="content">Žádejte jen o takové proměnné, časové období a skupiny subjektů, bez kterých se váš projekt neobejde. Základním pravidlem je, že si vystačíte s anonymizovanými daty – o data pseudonymizovaná lze žádat pouze pro vědecký výzkum, a to jen pokud v projektu přesvědčivě zdůvodníte, proč anonymizace nestačí.</p>
+            </gov-stepper-item>
 
-  <gov-stepper size="m">
-    <gov-stepper-item color="primary" prefix="1">
-      <span slot="prefix">1</span>
-      <p slot="headline">Ověřte zákonný účel svého záměru</p>
-      <p slot="content">Data smíte využít výhradně pro vědecký výzkum, kontrolu veřejné správy nebo pro výuku a vzdělávání. Jakékoli jiné využití, například pro komerční účely nebo vývoj komerčních produktů, zákon nepřipouští.</p>
-    </gov-stepper-item>
+            <gov-stepper-item color="primary" prefix="4">
+              <span slot="prefix">4</span>
+              <p slot="headline">Zajistěte technickou a organizační bezpečnost dat</p>
+              <p slot="content">Musíte mít nastavena opatření proti úniku dat a zpětné identifikaci osob. Zároveň musíte předem znát všechny konkrétní pracovníky, kteří budou s daty pracovat, a zajistit, aby každý z nich podepsal prohlášení o důvěrnosti.</p>
+            </gov-stepper-item>
 
-    <gov-stepper-item color="primary" prefix="2">
-      <span slot="prefix">2</span>
-      <p slot="headline">Zkontrolujte, zda data nespadají do zákonných výluk</p>
-      <p slot="content">Požadovaná data musí být vedena v informačním systému veřejné správy, na který se zákon vztahuje (nejde například o systémy obcí, krajů či bezpečnostních sborů). Zároveň nesmí jít o vyloučené kategorie údajů, jako jsou biometrické údaje nebo údaje o poloze osob a vozidel.</p>
-    </gov-stepper-item>
+            <gov-stepper-item color="primary" prefix="5">
+              <span slot="prefix">5</span>
+              <p slot="headline">Doložte odbornou způsobilost (pouze u vědeckého výzkumu)</p>
+              <p slot="content">Pokud žádáte o data pro vědecký výzkum, připravte si podklady prokazující vaše dosavadní zkušenosti s výzkumem a vazbu na výzkumnou instituci. Podle povahy projektu může úřad vyžadovat také stanovisko etické komise.</p>
+            </gov-stepper-item>
 
-    <gov-stepper-item color="primary" prefix="3">
-      <span slot="prefix">3</span>
-      <p slot="headline">Vymezte pouze nezbytný rozsah a vhodnou formu dat</p>
-      <p slot="content">Žádejte jen o takové proměnné, časové období a skupiny subjektů, bez kterých se váš projekt neobejde. Základním pravidlem je, že si vystačíte s anonymizovanými daty – o data pseudonymizovaná lze žádat pouze pro vědecký výzkum, a to jen pokud v projektu přesvědčivě zdůvodníte, proč anonymizace nestačí.</p>
-    </gov-stepper-item>
+            <gov-stepper-item color="primary" prefix="6">
+              <span slot="prefix">6</span>
+              <p slot="headline">Počítejte se správním poplatkem a úhradou nákladů</p>
+              <p slot="content">S podáním žádosti je spojen správní poplatek 3 000 Kč a následná úhrada skutečných nákladů na přípravu dat.</p>
+            </gov-stepper-item>
+          </gov-stepper>
 
-    <gov-stepper-item color="primary" prefix="4">
-      <span slot="prefix">4</span>
-      <p slot="headline">Zajistěte technickou a organizační bezpečnost dat</p>
-      <p slot="content">Musíte mít nastavena opatření proti úniku dat a zpětné identifikaci osob. Zároveň musíte předem znát všechny konkrétní pracovníky, kteří budou s daty pracovat, a zajistit, aby každý z nich podepsal prohlášení o důvěrnosti.</p>
-    </gov-stepper-item>
+          <gov-spacer size="s"></gov-spacer>
+          <gov-button href="poplatky-a-náklady/" color="primary" size="m" type="outlined">Poplatky a náklady</gov-button>
+        </gov-card>
 
-    <gov-stepper-item color="primary" prefix="5">
-      <span slot="prefix">5</span>
-      <p slot="headline">Doložte odbornou způsobilost (pouze u vědeckého výzkumu)</p>
-      <p slot="content">Pokud žádáte o data pro vědecký výzkum, připravte si podklady prokazující vaše dosavadní zkušenosti s výzkumem a vazbu na výzkumnou instituci. Podle povahy projektu může úřad vyžadovat také stanovisko etické komise.</p>
-    </gov-stepper-item>
+        <gov-card>
+          <h2 id="nadpis3" slot="headline">Co přes řízený přístup získat nelze</h2>
+          <p>Řízený přístup se nevztahuje na všechna data veřejné správy. Než podáte žádost, ověřte si, zda požadované údaje nespadají do některé ze tří oblastí zákonných výluk.</p>
 
-    <gov-stepper-item color="primary" prefix="6">
-      <span slot="prefix">6</span>
-      <p slot="headline">Počítejte se správním poplatkem a úhradou nákladů</p>
-      <p slot="content">S podáním žádosti je spojen správní poplatek 3 000 Kč a následná úhrada skutečných nákladů na přípravu dat.</p>
-    </gov-stepper-item>
-  </gov-stepper>
+          <gov-stepper size="m">
+            <gov-stepper-item color="primary" prefix="1">
+              <span slot="prefix">1</span>
+              <p slot="headline">Data mimo působnost zákona</p>
+              <div slot="content">
+                <ul>
+                  <li>Informační systémy obcí, krajů a dobrovolných svazků obcí.</li>
+                  <li>Systémy bezpečnostních sborů a systémy sloužící k zajišťování obrany, vnitřní bezpečnosti a krizového řízení.</li>
+                  <li>Utajované informace.</li>
+                  <li>Data z oblasti dohledu nad finančním trhem a opatření proti praní špinavých peněz (AML).</li>
+                  <li>Archivnictví a výkon spisové služby.</li>
+                </ul>
+              </div>
+            </gov-stepper-item>
 
-  <gov-spacer size="s"></gov-spacer>
-  <gov-button href="poplatky-a-náklady/" color="primary" size="m" type="outlined">Poplatky a náklady</gov-button>
+            <gov-stepper-item color="primary" prefix="2">
+              <span slot="prefix">2</span>
+              <p slot="headline">Zákonem vyloučené kategorie dat</p>
+              <div slot="content">
+                <ul>
+                  <li>Biometrické údaje.</li>
+                  <li>Údaje o pohybu a poloze osob nebo vozidel.</li>
+                  <li>Data o mezinárodní ochraně a pobytu cizinců.</li>
+                  <li>Vybraná data z trestního řízení a o činnosti bezpečnostních sborů.</li>
+                </ul>
+              </div>
+            </gov-stepper-item>
 
+            <gov-stepper-item color="primary" prefix="3">
+              <span slot="prefix">3</span>
+              <p slot="headline">Data podléhající individuálnímu posouzení chráněných zájmů</p>
+              <div slot="content">
+                <p>Případy, ve kterých by zpřístupnění dat nepřiměřeně zasáhlo:</p>
+                <ul>
+                  <li>do obrany a bezpečnosti státu, krizového řízení nebo zahraničněpolitických zájmů ČR,</li>
+                  <li>bankovního tajemství nebo daňové mlčenlivosti,</li>
+                  <li>probíhající kontroly, správního či soudního řízení nebo činnosti zpravodajských služeb.</li>
+                </ul>
+              </div>
+            </gov-stepper-item>
+          </gov-stepper>
 
- </section>
-      <section class="gov-block" aria-labelledby="nadpis0">>
-  <h2 style="margin-top: 0;">Co přes řízený přístup získat nelze</h2>
-  <p>Řízený přístup se nevztahuje na všechna data veřejné správy. Než podáte žádost, ověřte si, zda požadované údaje nespadají do některé ze tří oblastí zákonných výluk.</p>
+          <gov-spacer size="s"></gov-spacer>
+          <p>Pokud si nejste jisti, zda se na požadovaná data některá z těchto výluk nevztahuje, ověřte si to předem prostřednictvím bezplatné žádosti o <a href="předběžná-informace/">předběžnou informaci</a>.</p>
+        </gov-card>
 
-  <gov-stepper size="m">
-    <gov-stepper-item color="primary" prefix="1">
-      <span slot="prefix">1</span>
-      <p slot="headline">Data mimo působnost zákona</p>
-      <div slot="content">
-        <ul>
-          <li>Informační systémy obcí, krajů a dobrovolných svazků obcí.</li>
-          <li>Systémy bezpečnostních sborů a systémy sloužící k zajišťování obrany, vnitřní bezpečnosti a krizového řízení.</li>
-          <li>Utajované informace.</li>
-          <li>Data z oblasti dohledu nad finančním trhem a opatření proti praní špinavých peněz (AML).</li>
-          <li>Archivnictví a výkon spisové služby.</li>
-        </ul>
-      </div>
-    </gov-stepper-item>
+        <gov-card>
+          <h2 id="nadpis4" slot="headline">Formy zpřístupnění dat</h2>
+          <p>Podobu, v jaké se k datům dostanete, určí úřad v rozhodnutí podle citlivosti údajů a povahy vašeho záměru. Zákon zná čtyři formy zpřístupnění, přičemž úřad vždy zvolí tu nejméně invazivní variantu, která ještě umožní naplnit váš účel.</p>
 
-    <gov-stepper-item color="primary" prefix="2">
-      <span slot="prefix">2</span>
-      <p slot="headline">Zákonem vyloučené kategorie dat</p>
-      <div slot="content">
-        <ul>
-          <li>Biometrické údaje.</li>
-          <li>Údaje o pohybu a poloze osob nebo vozidel.</li>
-          <li>Data o mezinárodní ochraně a pobytu cizinců.</li>
-          <li>Vybraná data z trestního řízení a o činnosti bezpečnostních sborů.</li>
-        </ul>
-      </div>
-    </gov-stepper-item>
+          <gov-stepper size="m">
+            <gov-stepper-item color="primary">
+              <p slot="headline">Anonymizované datové sady</p>
+              <p slot="content">Kopie dat zbavená všech údajů umožňujících přímou či nepřímou identifikaci osob (takto upravená sada se může následně stát i otevřenými daty).</p>
+            </gov-stepper-item>
 
-    <gov-stepper-item color="primary" prefix="3">
-      <span slot="prefix">3</span>
-      <p slot="headline">Data podléhající individuálnímu posouzení chráněných zájmů</p>
-      <div slot="content">
-        <p>Případy, ve kterých by zpřístupnění dat nepřiměřeně zasáhlo:</p>
-        <ul>
-          <li>do obrany a bezpečnosti státu, krizového řízení nebo zahraničněpolitických zájmů ČR,</li>
-          <li>bankovního tajemství nebo daňové mlčenlivosti,</li>
-          <li>probíhající kontroly, správního či soudního řízení nebo činnosti zpravodajských služeb.</li>
-        </ul>
-      </div>
-    </gov-stepper-item>
-  </gov-stepper>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Agregované výstupy</p>
+              <p slot="content">Souhrnné tabulky bez individuálních záznamů.</p>
+            </gov-stepper-item>
 
-  <gov-spacer size="s"></gov-spacer>
-  <p>Pokud si nejste jisti, zda se na požadovaná data některá z těchto výluk nevztahuje, ověřte si to předem prostřednictvím bezplatné žádosti o <a href="předběžná-informace/">předběžnou informaci</a>.</p>
- </section>
-      <section class="gov-block" aria-labelledby="nadpis0">
-  <h2 style="margin-top: 0;">Formy zpřístupnění dat</h2>
-  <p>Podobu, v jaké se k datům dostanete, určí úřad v rozhodnutí podle citlivosti údajů a povahy vašeho záměru. Zákon zná čtyři formy zpřístupnění, přičemž úřad vždy zvolí tu nejméně invazivní variantu, která ještě umožní naplnit váš účel.</p>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Práce v bezpečném zpracovatelském prostředí</p>
+              <p slot="content">Vzdálené připojení do zabezpečené infrastruktury poskytovatele pro citlivá data, která nesmí opustit úřad. Analýzy provádíte přímo v něm a odnášíte si jen předem zkontrolované výsledky.</p>
+            </gov-stepper-item>
 
-  <gov-stepper size="m">
-    <gov-stepper-item color="primary">
-      <p slot="headline">Anonymizované datové sady</p>
-      <p slot="content">Kopie dat zbavená všech údajů umožňujících přímou či nepřímou identifikaci osob (takto upravená sada se může následně stát i otevřenými daty).</p>
-    </gov-stepper-item>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Pseudonymizovaná data (pouze pro vědecký výzkum)</p>
+              <p slot="content">Identifikátory jsou nahrazeny kódy a klíč k jejich přiřazení zůstává u správce. Tato forma je vyhrazena výhradně pro vědecký výzkum a podléhá předchozímu posouzení vlivu na ochranu osobních údajů.</p>
+            </gov-stepper-item>
+          </gov-stepper>
+        </gov-card>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Agregované výstupy</p>
-      <p slot="content">Souhrnné tabulky bez individuálních záznamů.</p>
-    </gov-stepper-item>
+        <gov-card>
+          <h2 id="nadpis5" slot="headline">Popis záměru využití dat</h2>
+          <p>Projekt využití dat je klíčovou přílohou vaší žádosti. Právě na jeho základě úřad posuzuje, zda má váš záměr zákonný účel, zda je technicky proveditelný a zda jsou chráněné údaje v bezpečí.</p>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Práce v bezpečném zpracovatelském prostředí</p>
-      <p slot="content">Vzdálené připojení do zabezpečené infrastruktury poskytovatele pro citlivá data, která nesmí opustit úřad. Analýzy provádíte přímo v něm a odnášíte si jen předem zkontrolované výsledky.</p>
-    </gov-stepper-item>
+          <gov-stepper size="m">
+            <gov-stepper-item color="primary">
+              <p slot="headline">Vymezení požadovaných dat</p>
+              <p slot="content">Konkrétní informační systém, požadované proměnné, časové období a sledovanou populaci. Ideálně odkažte přímo na popisy datových rozhraní a objektů v Národním katalogu dat. Pokud žádáte o propojení dat z více oblastí, přesně popište klíč a způsob jejich propojení.</p>
+            </gov-stepper-item>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Pseudonymizovaná data (pouze pro vědecký výzkum)</p>
-      <p slot="content">Identifikátory jsou nahrazeny kódy a klíč k jejich přiřazení zůstává u správce. Tato forma je vyhrazena výhradně pro vědecký výzkum a podléhá předchozímu posouzení vlivu na ochranu osobních údajů.</p>
-    </gov-stepper-item>
-  </gov-stepper>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Podrobný popis účelu</p>
+              <p slot="content">Výzkumná otázka, cíl kontroly nebo náplň výuky. Vysvětlete, proč účelu nelze dosáhnout bez těchto konkrétních dat (např. z veřejně dostupných statistik).</p>
+            </gov-stepper-item>
 
- </section>
-      <section class="gov-block" aria-labelledby="nadpis0">
+            <gov-stepper-item color="primary">
+              <p slot="headline">Forma a způsob zpřístupnění</p>
+              <p slot="content">Zda požadujete anonymizovaná data, agregované výstupy, nebo práci v bezpečném prostředí. Pokud pro vědecký výzkum žádáte o data pseudonymizovaná, musíte podrobně zdůvodnit, proč vám anonymizovaná data nestačí.</p>
+            </gov-stepper-item>
 
- <h2 style="margin-top: 0;">Popis záměru využití dat</h2>
-  <p>Projekt využití dat je klíčovou přílohou vaší žádosti. Právě na jeho základě úřad posuzuje, zda má váš záměr zákonný účel, zda je technicky proveditelný a zda jsou chráněné údaje v bezpečí.</p>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Doba trvání přístupu</p>
+              <p slot="content">Reálná délka projektu, po kterou potřebujete s daty pracovat.</p>
+            </gov-stepper-item>
 
-  <gov-stepper size="m">
-    <gov-stepper-item color="primary">
-      <p slot="headline">Vymezení požadovaných dat</p>
-      <p slot="content">Konkrétní informační systém, požadované proměnné, časové období a sledovanou populaci. Ideálně odkažte přímo na popisy datových rozhraní a objektů v Národním katalogu dat. Pokud žádáte o propojení dat z více oblastí, přesně popište klíč a způsob jejich propojení.</p>
-    </gov-stepper-item>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Životní cyklus dat</p>
+              <p slot="content">Kde budou data uložena a jakým způsobem budou po ukončení projektu bezpečně smazána.</p>
+            </gov-stepper-item>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Podrobný popis účelu</p>
-      <p slot="content">Výzkumná otázka, cíl kontroly nebo náplň výuky. Vysvětlete, proč účelu nelze dosáhnout bez těchto konkrétních dat (např. z veřejně dostupných statistik).</p>
-    </gov-stepper-item>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Technické zabezpečení</p>
+              <p slot="content">Popis datového úložiště, řízení přístupových práv a technických či organizačních opatření proti zneužití nebo zpětné identifikaci osob.</p>
+            </gov-stepper-item>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Forma a způsob zpřístupnění</p>
-      <p slot="content">Zda požadujete anonymizovaná data, agregované výstupy, nebo práci v bezpečném prostředí. Pokud pro vědecký výzkum žádáte o data pseudonymizovaná, musíte podrobně zdůvodnit, proč vám anonymizovaná data nestačí.</p>
-    </gov-stepper-item>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Jmenný seznam osob s přístupem</p>
+              <p slot="content">Kompletní seznam všech členů týmu, kteří budou s daty reálně pracovat.</p>
+            </gov-stepper-item>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Doba trvání přístupu</p>
-      <p slot="content">Reálná délka projektu, po kterou potřebujete s daty pracovat.</p>
-    </gov-stepper-item>
+            <gov-stepper-item color="primary">
+              <p slot="headline">Doplnění u vědeckého výzkumu</p>
+              <p slot="content">Doklad odborné způsobilosti, označení výzkumné instituce, podrobný popis zamýšleného výzkumu a případné stanovisko etické komise.</p>
+            </gov-stepper-item>
+          </gov-stepper>
+        </gov-card>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Životní cyklus dat</p>
-      <p slot="content">Kde budou data uložena a jakým způsobem budou po ukončení projektu bezpečně smazána.</p>
-    </gov-stepper-item>
+        <gov-card>
+          <h2 id="nadpis6" slot="headline">Podání žádosti o řízený přístup</h2>
+          <p>Všechny žádosti se podávají elektronicky prostřednictvím formuláře v NKD vždy DIA. Tento postup platí jednotně bez ohledu na to, který úřad požadovaná data spravuje – žadatel tak nemusí složitě zjišťovat příslušnost jednotlivých institucí.</p>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Technické zabezpečení</p>
-      <p slot="content">Popis datového úložiště, řízení přístupových práv a technických či organizačních opatření proti zneužití nebo zpětné identifikaci osob.</p>
-    </gov-stepper-item>
+          <gov-spacer size="m"></gov-spacer>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Jmenný seznam osob s přístupem</p>
-      <p slot="content">Kompletní seznam všech členů týmu, kteří budou s daty reálně pracovat.</p>
-    </gov-stepper-item>
+          <gov-button href="" color="primary" size="m" type="solid">Žádost o řízený přístup</gov-button>
+        </gov-card>
 
-    <gov-stepper-item color="primary">
-      <p slot="headline">Doplnění u vědeckého výzkumu</p>
-      <p slot="content">Doklad odborné způsobilosti, označení výzkumné instituce, podrobný popis zamýšleného výzkumu a případné stanovisko etické komise.</p>
-    </gov-stepper-item>
-  </gov-stepper>
- </section>
-      <section class="gov-block" aria-labelledby="nadpis0">
+        <gov-card>
+          <h2 id="nadpis7" slot="headline">Posouzení žádosti, úhrada nákladů a rozhodnutí</h2>
 
-  <h2 style="margin-top: 0;">Podání žádosti o řízený přístup</h2>
-  <p>Všechny žádosti se podávají elektronicky prostřednictvím formuláře v NKD vždy DIA. Tento postup platí jednotně bez ohledu na to, který úřad požadovaná data spravuje – žadatel tak nemusí složitě zjišťovat příslušnost jednotlivých institucí.</p>
+          <h3 id="nadpis7-0">Posouzení žádosti</h3>
+          <p>Po přijetí žádosti příslušný úřad ověří, zda splňujete všechny zákonné podmínky a zda zpřístupnění dat nepřiměřeně nezasáhne do chráněných zájmů. Pokud žádáte o propojení dat od více správců, vyžádá si DIA závazná stanoviska všech dotčených úřadů – nesouhlas jediného z nich vede k zamítnutí žádosti, pokud ji neupravíte a neomezíte jen na data souhlasících správců. V případech, kdy mají být pro vědecký výzkum zpřístupněna pseudonymizovaná data, provede úřad také posouzení vlivu na ochranu osobních údajů.</p>
 
-  <gov-spacer size="m"></gov-spacer>
+          <h3 id="nadpis7-1">Úhrada nákladů</h3>
+          <p>Ještě před vydáním rozhodnutí vám úřad písemně oznámí vyčíslenou výši skutečných nákladů na přípravu dat, anonymizaci nebo provoz bezpečného prostředí. Tuto částku musíte uhradit do 30 dnů od doručení výzvy – pokud ji včas nezaplatíte, úřad žádost zamítne.</p>
 
-  <gov-button href="" color="primary" size="m" type="solid">Žádost o řízený přístup</gov-button>
+          <h3 id="nadpis7-2">Rozhodnutí</h3>
+          <p>Rozhodnutí vydá úřad podle aktu o správě dat do 2 měsíců od obdržení žádosti, přičemž u mimořádně rozsáhlých a složitých případů může tuto lhůtu prodloužit nejvýše o 30 dnů. Úřad žádosti buď vyhoví a v rozhodnutí závazně určí rozsah dat, formu a způsob jejich zpřístupnění, dobu trvání přístupu i další bezpečnostní podmínky, nebo žádost zamítne.</p>
+        </gov-card>
 
- </section>
-      <section class="gov-block" aria-labelledby="nadpis0">
+        <gov-card>
+          <h2 id="nadpis8" slot="headline">Příslušné subjekty</h2>
+          <p>Ačkoliv žádost podáváte vždy k Digitální a informační agentuře, o jejím vyřízení rozhoduje konkrétní orgán podle povahy požadovaných dat. Sama DIA rozhoduje v případech, kdy žádost vyžaduje propojení dat od více různých správců. Ve většině ostatních případů DIA žádost po kontrole formálních náležitostí postoupí buď přímo příslušnému správci dat, nebo jednomu ze čtyř specializovaných příslušných subjektů, které zákon určil pro klíčové datové oblasti veřejné správy.</p>
 
-  <h2 style="margin-top: 0;">Posouzení žádosti, úhrada nákladů a rozhodnutí</h2>
-
-  <h3>Posouzení žádosti</h3>
-  <p>Po přijetí žádosti příslušný úřad ověří, zda splňujete všechny zákonné podmínky a zda zpřístupnění dat nepřiměřeně nezasáhne do chráněných zájmů. Pokud žádáte o propojení dat od více správců, vyžádá si DIA závazná stanoviska všech dotčených úřadů – nesouhlas jediného z nich vede k zamítnutí žádosti, pokud ji neupravíte a neomezíte jen na data souhlasících správců. V případech, kdy mají být pro vědecký výzkum zpřístupněna pseudonymizovaná data, provede úřad také posouzení vlivu na ochranu osobních údajů.</p>
-
-  <h3>Úhrada nákladů</h3>
-  <p>Ještě před vydáním rozhodnutí vám úřad písemně oznámí vyčíslenou výši skutečných nákladů na přípravu dat, anonymizaci nebo provoz bezpečného prostředí. Tuto částku musíte uhradit do 30 dnů od doručení výzvy – pokud ji včas nezaplatíte, úřad žádost zamítne.</p>
-
-  <h3>Rozhodnutí</h3>
-  <p>Rozhodnutí vydá úřad podle aktu o správě dat do 2 měsíců od obdržení žádosti, přičemž u mimořádně rozsáhlých a složitých případů může tuto lhůtu prodloužit nejvýše o 30 dnů. Úřad žádosti buď vyhoví a v rozhodnutí závazně určí rozsah dat, formu a způsob jejich zpřístupnění, dobu trvání přístupu i další bezpečnostní podmínky, nebo žádost zamítne.</p>
-
- </section>
-      <section class="gov-block" aria-labelledby="nadpis0">
-
-  <h2 style="margin-top: 0;">Příslušné subjekty</h2>
-  <p>Ačkoliv žádost podáváte vždy k Digitální a informační agentuře, o jejím vyřízení rozhoduje konkrétní orgán podle povahy požadovaných dat. Sama DIA rozhoduje v případech, kdy žádost vyžaduje propojení dat od více různých správců. Ve většině ostatních případů DIA žádost po kontrole formálních náležitostí postoupí buď přímo příslušnému správci dat, nebo jednomu ze čtyř specializovaných příslušných subjektů, které zákon určil pro klíčové datové oblasti veřejné správy.</p>
-
-  <gov-table>
-    <table>
-      <thead>
-        <tr>
-          <th scope="col">Příslušný subjekt</th>
-          <th scope="col">Oblast dat</th>
-          <th scope="col">Příklady datových sad</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Ministerstvo práce a sociálních věcí (MPSV)</strong></td>
-          <td>Sociální zabezpečení, zaměstnanost a sociální politika</td>
-          <td>Nepojistné sociální dávky (příspěvek na bydlení, dávky v hmotné nouzi, přídavek na dítě, rodičovský příspěvek, příspěvek na péči), evidence uchazečů o zaměstnání a volných míst, zaměstnávání cizinců.</td>
-        </tr>
-        <tr>
-          <td><strong>Český statistický úřad (ČSÚ)</strong></td>
-          <td>Statistická data</td>
-          <td>Individuální data ze statistických šetření: Sčítání lidu, domů a bytů, Výběrové šetření pracovních sil (VŠPS), šetření Životní podmínky (EU-SILC), statistická zjišťování u podniků.</td>
-        </tr>
-        <tr>
-          <td><strong>Generální finanční ředitelství (GFŘ)</strong></td>
-          <td>Daňová data</td>
-          <td>Data z daňových přiznání (daň z příjmů fyzických a právnických osob, DPH), kontrolní hlášení DPH.</td>
-        </tr>
-        <tr>
-          <td><strong>Ústav zdravotnických informací a statistiky ČR (ÚZIS ČR)</strong></td>
-          <td>Zdravotnická data a statistiky</td>
-          <td>Registry Národního zdravotnického informačního systému: Národní registr hrazených zdravotních služeb, Národní onkologický registr, Národní registr reprodukčního zdraví, Národní registr zdravotnických pracovníků.</td>
-        </tr>
-      </tbody>
-    </table>
-  </gov-table>
-  
-      </section>
-    </main>
-  </gov-layout-column>
-
-</gov-layout>
+          <gov-table>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Příslušný subjekt</th>
+                  <th scope="col">Oblast dat</th>
+                  <th scope="col">Příklady datových sad</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Ministerstvo práce a sociálních věcí (MPSV)</strong></td>
+                  <td>Sociální zabezpečení, zaměstnanost a sociální politika</td>
+                  <td>Nepojistné sociální dávky (příspěvek na bydlení, dávky v hmotné nouzi, přídavek na dítě, rodičovský příspěvek, příspěvek na péči), evidence uchazečů o zaměstnání a volných míst, zaměstnávání cizinců.</td>
+                </tr>
+                <tr>
+                  <td><strong>Český statistický úřad (ČSÚ)</strong></td>
+                  <td>Statistická data</td>
+                  <td>Individuální data ze statistických šetření: Sčítání lidu, domů a bytů, Výběrové šetření pracovních sil (VŠPS), šetření Životní podmínky (EU-SILC), statistická zjišťování u podniků.</td>
+                </tr>
+                <tr>
+                  <td><strong>Generální finanční ředitelství (GFŘ)</strong></td>
+                  <td>Daňová data</td>
+                  <td>Data z daňových přiznání (daň z příjmů fyzických a právnických osob, DPH), kontrolní hlášení DPH.</td>
+                </tr>
+                <tr>
+                  <td><strong>Ústav zdravotnických informací a statistiky ČR (ÚZIS ČR)</strong></td>
+                  <td>Zdravotnická data a statistiky</td>
+                  <td>Registry Národního zdravotnického informačního systému: Národní registr hrazených zdravotních služeb, Národní onkologický registr, Národní registr reprodukčního zdraví, Národní registr zdravotnických pracovníků.</td>
+                </tr>
+              </tbody>
+            </table>
+          </gov-table>
+        </gov-card>
+      </main>
+    </gov-layout-column>
+  </gov-layout>
 </gov-container>

@@ -18,98 +18,82 @@ lang: cs
 
 
 <gov-container id="main">
-<gov-layout type="aside" variant="left">
+<gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
+  <h2 slot="headline" style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
+   <gov-spacer size="m"></gov-spacer>
+  <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
+</gov-banner>
 
-  
-  <gov-layout-column>
-    <aside>
-      <gov-flex direction="column" gap="m">
-        <nav aria-label="Obsah stránky">
-          <ul class="gov-table-of-contents gov-list--plain">
-            <li>
-              <a href="#nadpis0">Article Heading H2</a>
-            </li>
-            <li>
-              <a href="#nadpis1">Article Heading H2</a>
-              <ul>
+<gov-spacer size="m"></gov-spacer>
+
+  <gov-layout type="aside" variant="left">
+    <gov-layout-column>
+      <aside>
+        <gov-flex direction="column" gap="m">
+          <gov-card>
+            <h2 slot="headline">Obsah sekce</h2>
+            <nav aria-label="Obsah stránky">
+              <ul class="gov-table-of-contents gov-list--plain">
                 <li>
-                  <a href="#nadpis1-0">Article Heading H3</a>
-                  <ul>
-                    <li>
-                      <a href="#nadpis1-0-0">Article Heading H4</a>
-                    </li>
-                  </ul>
+                  <a href="#nadpis0">Postup žádosti o řízený přístup krok za krokem</a>
                 </li>
-                <li>
-                  <a href="#nadpis1-1">Article Heading H3</a>
-                </li>
+                <!-- Další položky doplňte podle skutečných nadpisů na stránce -->
               </ul>
-            </li>
-            <li>
-              <a href="#nadpis2">Article Heading H2</a>
-            </li>
-            <li>
-              <a href="#nadpis3">Article Heading H2</a>
-              <ul>
-                <li>
-                  <a href="#nadpis3-0">Article Heading H3</a>
-                </li>
-                <li>
-                  <a href="#nadpis3-1">Article Heading H3</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#nadpis4">Article Heading H2</a>
-            </li>
-          </ul>
-        </nav>
-      </gov-flex>
-    </aside>
-  </gov-layout-column>
+            </nav>
+          </gov-card>
+        </gov-flex>
+      </aside>
+    </gov-layout-column>
 
-
-  <gov-layout-column class="gov-text-content">
+<gov-layout-column class="gov-text-content">
     <main>
+      <gov-card>
+        <h2 id="nadpis0" slot="headline">Základní informace</h2>
+        <p>Podání řádné žádosti o řízený přístup vyžaduje důkladnou přípravu podkladů i úhradu správního poplatku. Institut předběžné informace proto slouží jako bezpečný mezikrok, ve kterém si svůj záměr nanečisto ověříte ještě před zahájením samotného řízení.</p>
 
-  <section class="gov-block" aria-labelledby="nadpis0">
+        <p>Získáte tak jistotu, zda lze požadovaná data zpřístupnit a jaké podmínky budete muset splnit, aniž byste riskovali zamítnutí zpoplatněné žádosti nebo zbytečnou administrativní zátěž.</p>
+      </gov-card>
 
-    <p>Podání řádné žádosti o řízený přístup vyžaduje důkladnou přípravu podkladů i úhradu správního poplatku. Institut předběžné informace proto slouží jako bezpečný mezikrok, ve kterém si svůj záměr nanečisto ověříte ještě před zahájením samotného řízení.</p>
+      <gov-card>
+        <h2 id="nadpis1" slot="headline">Kdy se vyplatí předběžnou informaci využít</h2>
 
-    <p>Získáte tak jistotu, zda lze požadovaná data zpřístupnit a jaké podmínky budete muset splnit, aniž byste riskovali zamítnutí zpoplatněné žádosti nebo zbytečnou administrativní zátěž.</p>
-  </section>
+        <p>O předběžnou informaci doporučujeme požádat vždy, když si nejste jisti, zda požadovaná data existují v použitelné podobě, zda nespadají do některé ze zákonných výluk nebo jaké předpoklady bude úřad pro jejich zpřístupnění vyžadovat.</p>
 
-  <section class="gov-block" aria-labelledby="nadpis1">
-    <h2 id="nadpis1">Kdy se vyplatí předběžnou informaci využít</h2>
+        <p>Zvláště přínosná je v situacích, kdy potřebujete propojit data od více správců najednou. Z písemné odpovědi předem zjistíte, zda je takové propojení právně a technicky proveditelné a které dotčené úřady budou muset k vaší budoucí žádosti vydat souhlasné závazné stanovisko.</p>
 
-    <p>O předběžnou informaci doporučujeme požádat vždy, když si nejste jisti, zda požadovaná data existují v použitelné podobě, zda nespadají do některé ze zákonných výluk nebo jaké předpoklady bude úřad pro jejich zpřístupnění vyžadovat.</p>
+        <p>Výzkumníkům tento krok zároveň pomůže ujasnit si technické parametry zpřístupnění – například jakou míru zabezpečení bude úřad požadovat, zda si pro svůj záměr vystačí s anonymizovanými daty, nebo zda bude nutné v projektu odůvodnit potřebu dat pseudonymizovaných či práci v bezpečném zpracovatelském prostředí.</p>
+      </gov-card>
 
-    <p>Zvláště přínosná je v situacích, kdy potřebujete propojit data od více správců najednou. Z písemné odpovědi předem zjistíte, zda je takové propojení právně a technicky proveditelné a které dotčené úřady budou muset k vaší budoucí žádosti vydat souhlasné závazné stanovisko.</p>
+      <gov-card>
+        <h2 id="nadpis2" slot="headline">Jak o předběžnou informaci požádat</h2>
 
-    <p>Výzkumníkům tento krok zároveň pomůže ujasnit si technické parametry zpřístupnění – například jakou míru zabezpečení bude úřad požadovat, zda si pro svůj záměr vystačí s anonymizovanými daty, nebo zda bude nutné v projektu odůvodnit potřebu dat pseudonymizovaných či práci v bezpečném zpracovatelském prostředí.</p>
-  </section>
+        <gov-stepper size="m">
 
-  <section class="gov-block" aria-labelledby="nadpis2">
-    <h2 id="nadpis2">Jak o předběžnou informaci požádat</h2>
+          <gov-stepper-item color="primary">
+            <p slot="content">Žádost podáváte přes Národní katalog dat vždy k Digitální a informační agentuře (DIA).</p>
+          </gov-stepper-item>
 
-    <ul>
-      <li><strong>Elektronické podání:</strong> Žádost podáváte přes Národní katalog dat (NKD) vždy k Digitální a informační agentuře (DIA).</li>
-      <li><strong>Bez zjišťování příslušnosti:</strong> Nemusíte hledat, který úřad data spravuje – DIA žádost vyřídí sama, nebo ji postoupí příslušnému správci dat či specializovanému příslušnému subjektu.</li>
-      <li><strong>Obsah žádosti:</strong> Popište požadovaná data a zdrojové informační systémy, uveďte účel svého záměru a formulujte konkrétní dotazy na úřad.</li>
-      <li><strong>Bez kompletní dokumentace:</strong> V této fázi ještě nedokládáte Projekt využití dat ani doklady o odborné způsobilosti.</li>
-    </ul>
-  </section>
+          <gov-stepper-item color="primary">
+            <p slot="content">DIA žádost vyřídí sama, nebo ji postoupí příslušnému správci dat či specializovanému příslušnému subjektu.</p>
+          </gov-stepper-item>
 
-  <section class="gov-block" aria-labelledby="nadpis3">
-    <h2 id="nadpis3">Vyřízení žádosti a závaznost odpovědi</h2>
+          <gov-stepper-item color="primary">
+            <p slot="content">Popište požadovaná data a zdrojové informační systémy, uveďte účel svého záměru a formulujte konkrétní dotazy na úřad.</p>
+          </gov-stepper-item>
 
-    <p>Možnost požádat o předběžnou informaci upravuje zákon č. 60/2026 Sb., o správě dat a o řízeném přístupu k datům, v návaznosti na § 139 správního řádu (zákon č. 500/2004 Sb.). Poskytnutí předběžné informace nepodléhá správnímu poplatku a příslušný úřad vám odpoví písemně do 30 dnů od doručení žádosti.</p>
+          <gov-stepper-item color="primary">
+            <p slot="content">V této fázi ještě nedokládáte projekt využití dat ani doklady o odborné způsobilosti.</p>
+          </gov-stepper-item>
+        </gov-stepper>
+      </gov-card>
 
-    <p>Ačkoliv předběžná informace není formálním rozhodnutím, kterým by vám úřad data rovnou zpřístupnil, poskytuje vám důležitou právní jistotu. Pokud následně podáte řádnou žádost o řízený přístup, je úřad při jejím posuzování vázán hledisky a podmínkami, které vám v předběžné informaci sdělil. Tato závaznost trvá po dobu uvedenou v odpovědi, pokud mezitím nedojde ke změně právních předpisů nebo rozhodných okolností.</p>
+      <gov-card>
+        <h2 id="nadpis3" slot="headline">Vyřízení žádosti a závaznost odpovědi</h2>
 
-  </section>
-    
+        <p>Možnost požádat o předběžnou informaci upravuje zákon č. 60/2026 Sb., o správě dat a o řízeném přístupu k datům, v návaznosti na § 139 správního řádu (zákon č. 500/2004 Sb.). Poskytnutí předběžné informace nepodléhá správnímu poplatku a příslušný úřad vám odpoví písemně do 30 dnů od doručení žádosti.</p>
 
+        <p>Ačkoliv předběžná informace není formálním rozhodnutím, kterým by vám úřad data rovnou zpřístupnil, poskytuje vám důležitou právní jistotu. Pokud následně podáte řádnou žádost o řízený přístup, je úřad při jejím posuzování vázán hledisky a podmínkami, které vám v předběžné informaci sdělil. Tato závaznost trvá po dobu uvedenou v odpovědi, pokud mezitím nedojde ke změně právních předpisů nebo rozhodných okolností.</p>
+      </gov-card>
     </main>
   </gov-layout-column>
 

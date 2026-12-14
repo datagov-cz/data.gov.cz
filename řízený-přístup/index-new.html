@@ -19,145 +19,17 @@ lang: cs
 <gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
   <h2 slot="headline" style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
    <gov-spacer size="m"></gov-spacer>
-  <gov-button href="" color="secondary" size="l" type="solid" slot="button">Žádost o řízený přístup</gov-button>
+  <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
 </gov-banner>
 
-
-
-<!-- gov-container id="main">
-<gov-layout type="aside" variant="left">
- 
-  <gov-layout-column>
-    <aside>
-      <gov-flex direction="column" gap="m">
-        <gov-card>
-        <nav aria-label="Obsah stránky">
-          <ul class="gov-table-of-contents gov-list--plain">
-            <li>
-              <a href="#nadpis0">Article Heading H2</a>
-            </li>
-            <li>
-              <a href="#nadpis1">Article Heading H2</a>
-              <ul>
-                <li>
-                  <a href="#nadpis1-0">Article Heading H3</a>
-                  <ul>
-                    <li>
-                      <a href="#nadpis1-0-0">Article Heading H4</a>
-                    </li>
-                  </ul>
-                </li>
-                <li>
-                  <a href="#nadpis1-1">Article Heading H3</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#nadpis2">Article Heading H2</a>
-            </li>
-            <li>
-              <a href="#nadpis3">Article Heading H2</a>
-              <ul>
-                <li>
-                  <a href="#nadpis3-0">Article Heading H3</a>
-                </li>
-                <li>
-                  <a href="#nadpis3-1">Article Heading H3</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#nadpis4">Article Heading H2</a>
-            </li>
-          </ul>
-        </nav>
-        </gov-card>
-      </gov-flex>
-    </aside>
-  </gov-layout-column>
-
-
-  <gov-layout-column class="gov-text-content">
-    <main>
-      <section aria-labelledby="nadpis0">
-
-  <gov-card direction="horizontal" accessible-label="Postup žádosti o řízený přístup krok za krokem" style="margin-top: 0;">
-    <h2 style="margin-top: 0;">Postup žádosti o řízený přístup krok za krokem</h2>
-
-    <gov-stepper size="l">
-      <gov-stepper-item color="primary" prefix="1">
-        <span slot="prefix">1</span>
-        <p slot="headline">Ověřte dostupnost dat a splnění podmínek</p>
-        <p slot="content">Zkontrolujte, zda data nejsou dostupná v otevřených datech nebo podle zákona č. 106/1999 Sb. a zda váš záměr spadá pod zákonný účel (vědecký výzkum, kontrola veřejné správy, vzdělávání).</p>
-      </gov-stepper-item>
-
-      <gov-stepper-item color="primary" prefix="2">
-        <span slot="prefix">2</span>
-        <p slot="headline">Požádejte o předběžnou informaci (doporučeno)</p>
-        <p slot="annotation">Lhůta do 30 dnů</p>
-        <p slot="content">Nejste si jisti, zda lze požadovaná data zpřístupnit nebo jak je propojit? Zeptejte se předem přes Národní katalog dat. Příslušný úřad vám odpoví do 30 dnů a vyhnete se zbytečnému placení poplatku za žádost, která by neprošla.</p>
-      </gov-stepper-item>
-
-      <gov-stepper-item color="primary" prefix="3">
-        <span slot="prefix">3</span>
-        <p slot="headline">Připravte popis záměru využití dat</p>
-        <p slot="content">V záměru využití dat popište přesný rozsah proměnných, účel, dobu trvání přístupu, zabezpečení dat a jmenný seznam všech osob, které s daty budou pracovat.</p>
-      </gov-stepper-item>
-
-      <gov-stepper-item color="primary" prefix="4">
-        <span slot="prefix">4</span>
-        <p slot="headline">Podejte žádost přes NKD a zaplaťte správní poplatek</p>
-        <p slot="annotation">Poplatek 3 000 Kč</p>
-        <p slot="content">Nemusíte složitě zjišťovat, který úřad data spravuje a kdo má o žádosti rozhodnout. Vše podáváte elektronicky přes Národní katalog dat k DIA – ta si příslušnost vyřeší za vás a žádost posoudí nebo ji postoupí příslušnému správci dat.</p>
-      </gov-stepper-item>
-
-      <gov-stepper-item color="primary" prefix="5">
-        <span slot="prefix">5</span>
-        <p slot="headline">Uhraďte vyčíslené náklady na přípravu dat</p>
-        <p slot="annotation">Lhůta do 30 dnů</p>
-        <p slot="content">Před vydáním rozhodnutí vám úřad zašle kalkulaci skutečných nákladů na odbornou přípravu dat. Uhraďte je do 30 dnů od výzvy, jinak bude žádost zamítnuta. Pro vědecký výzkum a vzdělávání může správce úhradu snížit nebo prominout.</p>
-      </gov-stepper-item>
-
-      <gov-stepper-item color="primary" prefix="6">
-        <span slot="prefix">6</span>
-        <p slot="headline">Vyčkejte na rozhodnutí úřadu</p>
-        <p slot="annotation">Lhůta 2 měsíce</p>
-        <p slot="content">Úřad vydá rozhodnutí, které určí přesný rozsah dat, formu předání (anonymizace, agregace nebo práce v bezpečném prostředí) a dobu platnosti přístupu.</p>
-      </gov-stepper-item>
-
-      <gov-stepper-item color="primary" prefix="7">
-        <span slot="prefix">7</span>
-        <p slot="headline">Pracujte s daty a dodržujte přísná pravidla</p>
-        <p slot="content">Data smíte využít výhradně ke schválenému účelu a nesmíte je bez povolení propojovat s jinými zdroji. Za pokus o zpětnou identifikaci osob hrozí pokuta až 10 milionů Kč, a to i jednotlivým členům řešitelského týmu. Po ukončení projektu data bezpečně smažte podle podmínek v rozhodnutí.</p>
-      </gov-stepper-item>
-    </gov-stepper>
-
-
-<div>
-  <div class="gov-button-group">
-    <gov-button href="předběžná-informace/" color="primary" size="m" type="solid">Předběžná informace</gov-button>  
-    <gov-button href="podmínky/" color="neutral" size="m" type="solid">Kompletní podmínky přístupu</gov-button>
-    <gov-button href="" color="secondary" size="m" type="solid">Žádost o řízený přístup</gov-button>
-  </div>
-</div>
-
-  </gov-card>
- 
-
-
-      </section>
-    </main>
-  </gov-layout-column>
-
-</gov-layout>
-</gov-container -->
-
+<gov-spacer size="m"></gov-spacer>
 
   <gov-layout type="aside" variant="left">
     <gov-layout-column>
       <aside>
         <gov-flex direction="column" gap="m">
           <gov-card>
+            <h2 slot="headline">Obsah sekce</h2>
             <nav aria-label="Obsah stránky">
               <ul class="gov-table-of-contents gov-list--plain">
                 <li>
@@ -175,7 +47,7 @@ lang: cs
       <main>
           <gov-card>
            <h2 id="nadpis0" slot="headline">Postup žádosti o řízený přístup krok za krokem</h2>
-            <gov-stepper size="l">
+            <gov-stepper size="m">
               <gov-stepper-item color="primary">
                 <span slot="prefix">1</span>
                 <p slot="headline">Ověřte dostupnost dat a splnění podmínek</p>
@@ -199,7 +71,7 @@ lang: cs
                 <span slot="prefix">4</span>
                 <p slot="headline">Podejte žádost přes NKD a zaplaťte správní poplatek</p>
                 <p slot="annotation">Poplatek 3 000 Kč</p>
-                <p slot="content">Nemusíte složitě zjišťovat, který úřad data spravuje a kdo má o žádosti rozhodnout. Vše podáváte elektronicky přes Národní katalog dat k Digitální a informační agentuře (DIA) – ta si příslušnost vyřeší za vás a žádost posoudí nebo ji postoupí příslušnému správci dat.</p>
+                <p slot="content">Nemusíte složitě zjišťovat, který úřad data spravuje a kdo má o žádosti rozhodnout. Vše podáváte elektronicky přes Národní katalog dat k Digitální a informační agentuře – ta si příslušnost vyřeší za vás a žádost posoudí nebo ji postoupí příslušnému správci dat.</p>
               </gov-stepper-item>
 
               <gov-stepper-item color="primary">
@@ -223,10 +95,12 @@ lang: cs
               </gov-stepper-item>
             </gov-stepper>
 
+            <gov-spacer size="m"></gov-spacer>
+
             <div class="gov-button-group">
               <gov-button href="předběžná-informace/" color="primary" size="m" type="solid">Předběžná informace</gov-button>
               <gov-button href="podmínky/" color="neutral" size="m" type="solid">Kompletní podmínky přístupu</gov-button>
-              <gov-button href="" color="secondary" size="m" type="solid">Žádost o řízený přístup</gov-button>
+              <!-- <gov-button href="" color="secondary" size="m" type="solid">Žádost o řízený přístup</gov-button> -->
             </div>
           </gov-card>
         </section>

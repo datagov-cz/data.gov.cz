@@ -16,117 +16,98 @@ lang: cs
 </style>
 
 
-
 <gov-container id="main">
-<gov-layout type="aside" variant="left">
+  <gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
+    <h2 slot="headline" style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
+    <gov-spacer size="m"></gov-spacer>
+    <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
+  </gov-banner>
 
-  
-  <gov-layout-column>
-    <aside>
-      <gov-flex direction="column" gap="m">
-        <nav aria-label="Obsah stránky">
-          <ul class="gov-table-of-contents gov-list--plain">
-            <li>
-              <a href="#nadpis0">Article Heading H2</a>
-            </li>
-            <li>
-              <a href="#nadpis1">Article Heading H2</a>
-              <ul>
+  <gov-spacer size="m"></gov-spacer>
+
+  <gov-layout type="aside" variant="left">
+    <gov-layout-column>
+      <aside>
+        <gov-flex direction="column" gap="m">
+          <gov-card>
+            <h2 slot="headline">Obsah sekce</h2>
+            <nav aria-label="Obsah stránky">
+              <ul class="gov-table-of-contents gov-list--plain">
                 <li>
-                  <a href="#nadpis1-0">Article Heading H3</a>
-                  <ul>
-                    <li>
-                      <a href="#nadpis1-0-0">Article Heading H4</a>
-                    </li>
-                  </ul>
+                  <a href="#nadpis0">Základní přehled</a>
                 </li>
                 <li>
-                  <a href="#nadpis1-1">Article Heading H3</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a href="#nadpis2">Article Heading H2</a>
-            </li>
-            <li>
-              <a href="#nadpis3">Article Heading H2</a>
-              <ul>
-                <li>
-                  <a href="#nadpis3-0">Article Heading H3</a>
+                  <a href="#nadpis1">Evropský akt o správě dat (Data Governance Act)</a>
                 </li>
                 <li>
-                  <a href="#nadpis3-1">Article Heading H3</a>
+                  <a href="#nadpis2">Zákon o správě dat a řízeném přístupu k datům</a>
+                </li>
+                <li>
+                  <a href="#nadpis3">Správní řád a navazující předpisy pro poplatky a náklady</a>
                 </li>
               </ul>
-            </li>
-            <li>
-              <a href="#nadpis4">Article Heading H2</a>
-            </li>
+            </nav>
+          </gov-card>
+        </gov-flex>
+      </aside>
+    </gov-layout-column>
+
+    <gov-layout-column class="gov-text-content">
+      <main>
+        <gov-card>
+          <h2 id="nadpis0" slot="headline">Základní přehled</h2>
+
+          <p>Řízený přístup k datům stojí na propojení evropského a českého práva. Základní pravidla pro bezpečné sdílení chráněných dat veřejného sektoru nastavuje přímo použitelné evropské nařízení (akt o správě dat), které na národní úrovni rozpracovává zákon o správě dat a o řízeném přístupu k datům.</p>
+
+          <p>Procesní postup úřadů při vyřizování žádostí, vydávání předběžných informací a vybírání poplatků se pak podpůrně řídí správním řádem, zákonem o správních poplatcích a prováděcí vyhláškou k úhradě nákladů.</p>
+        </gov-card>
+
+        <gov-card>
+          <h2 id="nadpis1" slot="headline"><a href="http://data.europa.eu/eli/reg/2022/868/oj" target="_blank">Evropský akt o správě dat (Data Governance Act)</a></h2>
+
+          <p>Základním evropským předpisem je <strong>nařízení Evropského parlamentu a Rady (EU) 2022/868 o evropské správě dat (akt o správě dat – DGA)</strong>, konkrétně jeho kapitola II (čl. 3 až 9). Nařízení je v České republice přímo použitelné, proto český zákon jeho ustanovení neopakuje a přímo z nařízení vycházejí zejména tato pravidla:</p>
+
+          <ul>
+            <li><strong>Předávání neosobních dat mimo EU (čl. 5 odst. 9 až 13):</strong> Nařízení vytváří společná pravidla pro opakované použití chráněných dat v celé Evropské unii a stanoví zvláštní podmínky a záruky pro případ, kdy má žadatel v úmyslu přenést neosobní data do třetí země mimo EU.</li>
+            <li><strong>Zákaz výhradních ujednání (čl. 4):</strong> Subjekty veřejného sektoru nesmějí uzavírat smlouvy ani jiná ujednání, která by poskytla výhradní právo na využití chráněných dat jedinému žadateli (s úzkými výjimkami nezbytnými pro poskytování služby ve veřejném zájmu).</li>
+            <li><strong>Lhůty pro vydání rozhodnutí (čl. 9 odst. 1):</strong> Úřad musí o žádosti rozhodnout nejpozději do <strong>2 měsíců</strong> od jejího obdržení. U mimořádně rozsáhlých a složitých žádostí lze tuto lhůtu prodloužit nejvýše o 30 dnů.</li>
+            <li><strong>Právo na účinnou právní ochranu (čl. 9 odst. 2):</strong> Nařízení garantuje každému žadateli právo podat opravný prostředek proti rozhodnutí úřadu a domáhat se soudního přezkumu.</li>
           </ul>
-        </nav>
-      </gov-flex>
-    </aside>
-  </gov-layout-column>
+        </gov-card>
 
+        <gov-card>
+          <h2 id="nadpis2" slot="headline"><a href="https://e-sbirka.gov.cz/eli/cz/sb/2026/60/2026-05-27" target="_blank">Zákon o správě dat a řízeném přístupu k datům</a></h2>
 
-  <gov-layout-column class="gov-text-content">
-    <main>
+          <p>Národní úpravu přináší <strong>zákon č. 60/2026 Sb., o správě dat, o řízeném přístupu k datům a o změně některých souvisejících zákonů</strong>. Tento zákon adaptuje evropský akt o správě dat na české prostředí a upravuje práva i povinnosti žadatelů a úřadů:</p>
 
-  <section class="gov-block" aria-labelledby="nadpis0">
-    <p>Řízený přístup k datům stojí na propojení evropského a českého práva. Základní pravidla pro bezpečné sdílení chráněných dat veřejného sektoru nastavuje přímo použitelné evropské nařízení (akt o správě dat), které na národní úrovni rozpracovává zákon o správě dat a o řízeném přístupu k datům.</p>
+          <ul>
+            <li><strong>Předmět úpravy a vymezení pojmů (§ 1 a § 2):</strong> Určuje návaznost na evropské nařízení a definuje základní pojmy, jako jsou správce dat, uživatel dat, příslušný subjekt nebo bezpečné zpracovatelské prostředí.</li>
+            <li><strong>Vyloučení působnosti a chráněné zájmy (§ 3 a § 4):</strong> Vymezuje systémy mimo působnost zákona (informační systémy obcí a krajů, bezpečnostních sborů, obrany, utajované informace, dohled nad finančním trhem a AML, archivnictví a spisová služba), vyloučené kategorie dat (biometrické a lokalizační údaje, pobyt cizinců, trestní řízení) a důvody zamítnutí kvůli ochraně jiných zájmů (bankovní tajemství, daňová mlčenlivost).</li>
+            <li><strong>Účely řízeného přístupu (§ 5):</strong> Stanoví tři zákonné účely pro běžné žadatele (vědecký výzkum, kontrola veřejné správy, výuka a vzdělávání) a zvláštní režim pro organizační složky státu (tvorba a vyhodnocování veřejných politik, RIA, analýza výkonu veřejné správy).</li>
+            <li><strong>Formy zpřístupnění dat (§ 6):</strong> Upravuje poskytování anonymizovaných datových sad, agregovaných výstupů, práci v bezpečném zpracovatelském prostředí a podmínky pro výjimečné povolení pseudonymizovaných dat pro vědecký výzkum.</li>
+            <li><strong>Podmínky povolení, žádost a Projekt využití dat (§ 7 a § 8):</strong> Stanoví podmínky pro vyhovění žádosti, pravidla podání přes Digitální a informační agenturu (Národní katalog dat) a povinné náležitosti Projektu využití dat.</li>
+            <li><strong>Příslušné subjekty a řízení o žádosti (§ 9 a § 10):</strong> Upravuje rozhodovací pravomoc DIA při propojování dat více správců, určuje čtyři příslušné subjekty (MPSV, ČSÚ, GFŘ a ÚZIS ČR) a upravuje vydávání závazných stanovisek či posouzení vlivu na ochranu osobních údajů (DPIA).</li>
+            <li><strong>Úhrada nákladů a sazebníky (§ 11):</strong> Stanoví povinnost žadatele uhradit skutečně vynaložené náklady do 30 dnů od výzvy, ukládá správcům dat zveřejňovat sazebníky a umožňuje snížení či prominutí úhrady u vědeckého výzkumu a vzdělávání.</li>
+            <li><strong>Povinnosti uživatele dat (§ 12):</strong> Zakotvuje účelovou vázanost dat, zákaz zpětné identifikace osob a neoprávněného propojování dat, povinnost mlčenlivosti pracovníků a bezpečného smazání dat po ukončení projektu.</li>
+            <li><strong>Přestupky a sankce (hlava IV, § 18 a § 19):</strong> Definuje přestupky při porušení povinností uživatele dat a stanoví pokutu až <strong>10 milionů Kč</strong> pro organizace i jednotlivé pracovníky s přístupem k datům.</li>
+            <li><strong>Zavedení správního poplatku (část druhá):</strong> Novelizuje zákon o správních poplatcích a zavádí poplatek <strong>3 000 Kč</strong> za přijetí žádosti o povolení řízeného přístupu.</li>
+          </ul>
+        </gov-card>
 
-    <p>Procesní postup úřadů při vyřizování žádostí, vydávání předběžných informací a vybírání poplatků se pak podpůrně řídí správním řádem, zákonem o správních poplatcích a prováděcí vyhláškou k úhradě nákladů.</p>
-  </section>
+        <gov-card>
+          <h2 id="nadpis3" slot="headline"><a href="https://e-sbirka.gov.cz/eli/cz/sb/2004/500/2025-07-01" target="_blank">Správní řád a navazující předpisy pro poplatky a náklady</a></h2>
 
-  <section class="gov-block" aria-labelledby="nadpis1">
-    <h2 id="nadpis1"><a href=" http://data.europa.eu/eli/reg/2022/868/oj" target="_blank">Evropský akt o správě dat (Data Governance Act)</a></h2>
+          <p>Pokud evropské nařízení DGA nebo zákon č. 60/2026 Sb. nestanoví zvláštní postup, řídí se jednání před úřadem <strong>zákonem č. 500/2004 Sb., správní řád</strong>. Finanční stránku řízení pak upravují také předpisy o správních poplatcích a prováděcí vyhláška:</p>
 
-    <p>Základním evropským předpisem je <strong>nařízení Evropského parlamentu a Rady (EU) 2022/868 o evropské správě dat (akt o správě dat – DGA)</strong>, konkrétně jeho kapitola II (čl. 3 až 9). Nařízení je v České republice přímo použitelné, proto český zákon jeho ustanovení neopakuje a přímo z nařízení vycházejí zejména tato pravidla:</p>
-
-    <ul>
-      <li><strong>Předávání neosobních dat mimo EU (čl. 5 odst. 9 až 13):</strong> Nařízení vytváří společná pravidla pro opakované použití chráněných dat v celé Evropské unii a stanoví zvláštní podmínky a záruky pro případ, kdy má žadatel v úmyslu přenést neosobní data do třetí země mimo EU.</li>
-      <li><strong>Zákaz výhradních ujednání (čl. 4):</strong> Subjekty veřejného sektoru nesmějí uzavírat smlouvy ani jiná ujednání, která by poskytla výhradní právo na využití chráněných dat jedinému žadateli (s úzkými výjimkami nezbytnými pro poskytování služby ve veřejném zájmu).</li>
-      <li><strong>Lhůty pro vydání rozhodnutí (čl. 9 odst. 1):</strong> Úřad musí o žádosti rozhodnout nejpozději do <strong>2 měsíců</strong> od jejího obdržení. U mimořádně rozsáhlých a složitých žádostí lze tuto lhůtu prodloužit nejvýše o 30 dnů.</li>
-      <li><strong>Právo na účinnou právní ochranu (čl. 9 odst. 2):</strong> Nařízení garantuje každému žadateli právo podat opravný prostředek proti rozhodnutí úřadu a domáhat se soudního přezkumu.</li>
-    </ul>
-  </section>
-
-  <section class="gov-block" aria-labelledby="nadpis2">
-    <h2 id="nadpis2"><a href="https://e-sbirka.gov.cz/eli/cz/sb/2026/60/2026-05-27" target="_blank">Zákon o správě dat a řízeném přístupu k datům</a></h2>
-
-    <p>Národní úpravu přináší <strong>zákon č. 60/2026 Sb., o správě dat, o řízeném přístupu k datům a o změně některých souvisejících zákonů</strong>. Tento zákon adaptuje evropský akt o správě dat na české prostředí a upravuje práva i povinnosti žadatelů a úřadů:</p>
-
-    <ul>
-      <li><strong>Předmět úpravy a vymezení pojmů (§ 1 a § 2):</strong> Určuje návaznost na evropské nařízení a definuje základní pojmy, jako jsou správce dat, uživatel dat, příslušný subjekt nebo bezpečné zpracovatelské prostředí.</li>
-      <li><strong>Vyloučení působnosti a chráněné zájmy (§ 3 a § 4):</strong> Vymezuje systémy mimo působnost zákona (informační systémy obcí a krajů, bezpečnostních sborů, obrany, utajované informace, dohled nad finančním trhem a AML, archivnictví a spisová služba), vyloučené kategorie dat (biometrické a lokalizační údaje, pobyt cizinců, trestní řízení) a důvody zamítnutí kvůli ochraně jiných zájmů (bankovní tajemství, daňová mlčenlivost).</li>
-      <li><strong>Účely řízeného přístupu (§ 5):</strong> Stanoví tři zákonné účely pro běžné žadatele (vědecký výzkum, kontrola veřejné správy, výuka a vzdělávání) a zvláštní režim pro organizační složky státu (tvorba a vyhodnocování veřejných politik, RIA, analýza výkonu veřejné správy).</li>
-      <li><strong>Formy zpřístupnění dat (§ 6):</strong> Upravuje poskytování anonymizovaných datových sad, agregovaných výstupů, práci v bezpečném zpracovatelském prostředí a podmínky pro výjimečné povolení pseudonymizovaných dat pro vědecký výzkum.</li>
-      <li><strong>Podmínky povolení, žádost a Projekt využití dat (§ 7 a § 8):</strong> Stanoví podmínky pro vyhovění žádosti, pravidla podání přes Digitální a informační agenturu (Národní katalog dat) a povinné náležitosti Projektu využití dat.</li>
-      <li><strong>Příslušné subjekty a řízení o žádosti (§ 9 a § 10):</strong> Upravuje rozhodovací pravomoc DIA při propojování dat více správců, určuje čtyři příslušné subjekty (MPSV, ČSÚ, GFŘ a ÚZIS ČR) a upravuje vydávání závazných stanovisek či posouzení vlivu na ochranu osobních údajů (DPIA).</li>
-      <li><strong>Úhrada nákladů a sazebníky (§ 11):</strong> Stanoví povinnost žadatele uhradit skutečně vynaložené náklady do 30 dnů od výzvy, ukládá správcům dat zveřejňovat sazebníky a umožňuje snížení či prominutí úhrady u vědeckého výzkumu a vzdělávání.</li>
-      <li><strong>Povinnosti uživatele dat (§ 12):</strong> Zakotvuje účelovou vázanost dat, zákaz zpětné identifikace osob a neoprávněného propojování dat, povinnost mlčenlivosti pracovníků a bezpečného smazání dat po ukončení projektu.</li>
-      <li><strong>Přestupky a sankce (hlava IV, § 18 a § 19):</strong> Definuje přestupky při porušení povinností uživatele dat a stanoví pokutu až <strong>10 milionů Kč</strong> pro organizace i jednotlivé pracovníky s přístupem k datům.</li>
-      <li><strong>Zavedení správního poplatku (část druhá):</strong> Novelizuje zákon o správních poplatcích a zavádí poplatek <strong>3 000 Kč</strong> za přijetí žádosti o povolení řízeného přístupu.</li>
-    </ul>
-  </section>
-
-  <section class="gov-block" aria-labelledby="nadpis3">
-    <h2 id="nadpis3"><a href="https://e-sbirka.gov.cz/eli/cz/sb/2004/500/2025-07-01" target="_blank">Správní řád a navazující předpisy pro poplatky a náklady</a></h2>
-
-    <p>Pokud evropské nařízení DGA nebo zákon č. 60/2026 Sb. nestanoví zvláštní postup, řídí se jednání před úřadem <strong>zákonem č. 500/2004 Sb., správní řád</strong>. Finanční stránku řízení pak upravují také předpisy o správních poplatcích a prováděcí vyhláška:</p>
-
-    <ul>
-      <li><strong>Předběžná informace (§ 139 správního řádu):</strong> Upravuje možnost obrátit se na úřad ještě před podáním žádosti. Úřad je povinen odpovědět bezplatně do 30 dnů a závěry uvedené v předběžné informaci jsou pro něj při následném řízení závazné.</li>
-      <li><strong>Průběh řízení o žádosti (§ 12, § 44 a násl., § 67 a § 149 správního řádu):</strong> Upravuje podání žádosti, její postoupení příslušnému správnímu orgánu ze strany DIA (§ 12), vyžádání závazných stanovisek dotčených správců dat při propojování více registrů (§ 149) a náležitosti samotného rozhodnutí (§ 67 a násl.).</li>
-      <li><strong>Náklady správního řízení (§ 79 správního řádu):</strong> Stanoví obecný procesní rámec pro rozhodování o nákladech správního řízení a povinnosti k jejich úhradě, na který navazuje zvláštní úprava úhrady skutečných nákladů v zákoně č. 60/2026 Sb.</li>
-      <li><strong>Správní poplatek za přijetí žádosti (zákon č. 634/2004 Sb., o správních poplatcích):</strong> Ve znění novely provedené zákonem č. 60/2026 Sb. stanoví pevný správní poplatek ve výši <strong>3 000 Kč</strong> za přijetí žádosti o povolení řízeného přístupu k datům.</li>
-      <li><strong>Kategorie uznatelných nákladů a sazebníky (prováděcí vyhláška k zákonu o správě dat):</strong> Podrobně rozpracovává pět kategorií uznatelných nákladů (od technické přípravy a anonymizace po bezpečné zpracovatelské prostředí), určuje jednotnou strukturu sazebníků pro hodinové sazby specialistů a stanoví pravidla pro snižování či promíjení úhrad u výzkumu a vzdělávání.</li>
-    </ul>
-  </section>
-    
-
-    </main>
-  </gov-layout-column>
-
-</gov-layout>
+          <ul>
+            <li><strong>Předběžná informace (§ 139 správního řádu):</strong> Upravuje možnost obrátit se na úřad ještě před podáním žádosti. Úřad je povinen odpovědět bezplatně do 30 dnů a závěry uvedené v předběžné informaci jsou pro něj při následném řízení závazné.</li>
+            <li><strong>Průběh řízení o žádosti (§ 12, § 44 a násl., § 67 a § 149 správního řádu):</strong> Upravuje podání žádosti, její postoupení příslušnému správnímu orgánu ze strany DIA (§ 12), vyžádání závazných stanovisek dotčených správců dat při propojování více registrů (§ 149) a náležitosti samotného rozhodnutí (§ 67 a násl.).</li>
+            <li><strong>Náklady správního řízení (§ 79 správního řádu):</strong> Stanoví obecný procesní rámec pro rozhodování o nákladech správního řízení a povinnosti k jejich úhradě, na který navazuje zvláštní úprava úhrady skutečných nákladů v zákoně č. 60/2026 Sb.</li>
+            <li><strong>Správní poplatek za přijetí žádosti (zákon č. 634/2004 Sb., o správních poplatcích):</strong> Ve znění novely provedené zákonem č. 60/2026 Sb. stanoví pevný správní poplatek ve výši <strong>3 000 Kč</strong> za přijetí žádosti o povolení řízeného přístupu k datům.</li>
+            <li><strong>Kategorie uznatelných nákladů a sazebníky (prováděcí vyhláška k zákonu o správě dat):</strong> Podrobně rozpracovává pět kategorií uznatelných nákladů (od technické přípravy a anonymizace po bezpečné zpracovatelské prostředí), určuje jednotnou strukturu sazebníků pro hodinové sazby specialistů a stanoví pravidla pro snižování či promíjení úhrad u výzkumu a vzdělávání.</li>
+          </ul>
+        </gov-card>
+      </main>
+    </gov-layout-column>
+  </gov-layout>
 </gov-container>

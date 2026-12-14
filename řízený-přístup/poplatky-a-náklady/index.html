@@ -1,0 +1,158 @@
+---
+layout: contained
+title: Poplatky a náklady
+ref: ControlledAccess
+lang: cs
+---
+
+<style>
+    p + p {
+    margin-top: 1.25em;
+    }
+
+    gov-stepper p {
+    margin-top: 0;
+    }
+</style>
+
+
+
+<gov-container id="main">
+<gov-layout type="aside" variant="left">
+
+  
+  <gov-layout-column>
+    <aside>
+      <gov-flex direction="column" gap="m">
+        <nav aria-label="Obsah stránky">
+          <ul class="gov-table-of-contents gov-list--plain">
+            <li>
+              <a href="#nadpis0">Article Heading H2</a>
+            </li>
+            <li>
+              <a href="#nadpis1">Article Heading H2</a>
+              <ul>
+                <li>
+                  <a href="#nadpis1-0">Article Heading H3</a>
+                  <ul>
+                    <li>
+                      <a href="#nadpis1-0-0">Article Heading H4</a>
+                    </li>
+                  </ul>
+                </li>
+                <li>
+                  <a href="#nadpis1-1">Article Heading H3</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="#nadpis2">Article Heading H2</a>
+            </li>
+            <li>
+              <a href="#nadpis3">Article Heading H2</a>
+              <ul>
+                <li>
+                  <a href="#nadpis3-0">Article Heading H3</a>
+                </li>
+                <li>
+                  <a href="#nadpis3-1">Article Heading H3</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="#nadpis4">Article Heading H2</a>
+            </li>
+          </ul>
+        </nav>
+      </gov-flex>
+    </aside>
+  </gov-layout-column>
+
+
+  <gov-layout-column class="gov-text-content">
+    <main>
+
+      <section class="gov-block" aria-labelledby="nadpis0">
+
+    <p>Řízený přístup k datům není bezplatný. Prvotní příprava chráněných dat, jejich anonymizace a zabezpečení totiž vyžadují odbornou práci specialistů i technické zázemí. Zákon proto stanoví, že náklady spojené se zpřístupněním dat nese žadatel.</p>
+
+    <p>Zároveň tímto zákon chrání před neodůvodněnými požadavky. Úřad smí požadovat úhradu pouze skutečně vynaložených nákladů a každý správce dat musí své sazby předem zveřejnit.</p>
+  </section>
+
+  <section class="gov-block" aria-labelledby="nadpis1">
+    <h2 id="nadpis1">Dvě složky platby</h2>
+
+    <p>Celková platba za vyřízení řízeného přístupu se skládá ze dvou částí, které hradíte v různých fázích řízení:</p>
+
+    <gov-stepper size="l">
+      <gov-stepper-item color="primary" prefix="1">
+        <span slot="prefix">1</span>
+        <p slot="headline">Správní poplatek 3 000 Kč</p>
+        <p slot="content">Hradíte ho při podání žádosti za její přijetí.</p>
+      </gov-stepper-item>
+
+      <gov-stepper-item color="primary" prefix="2">
+        <span slot="prefix">2</span>
+        <p slot="headline">Úhrada skutečných nákladů na přípravu dat</p>
+        <p slot="content">Výši nákladů vám úřad písemně vyčíslí podle náročnosti vaší žádosti ještě před vydáním samotného rozhodnutí. Částku musíte zaplatit do 30 dnů od oznámení výzvy – pokud náklady včas neuhradíte, úřad žádost zamítne.</p>
+      </gov-stepper-item>
+    </gov-stepper>
+  </section>
+
+  <section class="gov-block" aria-labelledby="nadpis2">
+    <h2 id="nadpis2">Pět kategorií uznatelných nákladů</h2>
+
+    <p>Připravovaná prováděcí vyhláška člení uznatelné náklady do pěti kategorií, které slouží jako vzor pro stanovení sazebníků u všech správců dat:</p>
+
+    <gov-stepper size="l">
+      <gov-stepper-item color="primary" prefix="1">
+        <span slot="prefix">1</span>
+        <p slot="headline">Rozmnožování, poskytování a šíření dat</p>
+        <p slot="content">Nejde jen o prosté předání souboru, ale o veškerou technickou práci, bez které by data nebylo možné žadateli použitelně zpřístupnit.</p>
+      </gov-stepper-item>
+
+      <gov-stepper-item color="primary" prefix="2">
+        <span slot="prefix">2</span>
+        <p slot="headline">Vypořádání práv</p>
+        <p slot="content">Data sice drží veřejná správa, ale některá práva k nim mohou patřit jiné osobě – například autorská práva k definici datové sady, práva pořizovatele databáze nebo práva k dokumentaci. Tato kategorie pokrývá práci nutnou k ověření, zda, v jakém rozsahu a za jakých podmínek lze data poskytnout.</p>
+      </gov-stepper-item>
+
+      <gov-stepper-item color="primary" prefix="3">
+        <span slot="prefix">3</span>
+        <p slot="headline">Anonymizace a pseudonymizace</p>
+        <p slot="content">Anonymizace upraví data tak, aby osoby nebylo možné identifikovat ani v budoucnu. Pseudonymizace nahradí identifikační údaje kódy, přičemž klíč k jejich přiřazení zůstává u správce. Jde o odbornou činnost vyžadující znalosti IT, datové analytiky, ochrany osobních údajů i dané agendy. Náklady vznikají při samotné úpravě dat i při posouzení, zda je zvolená úprava dostatečná.</p>
+      </gov-stepper-item>
+
+      <gov-stepper-item color="primary" prefix="4">
+        <span slot="prefix">4</span>
+        <p slot="headline">Získání práv nebo souhlasu třetích osob</p>
+        <p slot="content">Tato kategorie pokrývá případy, kdy je k využití dat nutný souhlas subjektů údajů nebo svolení držitelů dat, tedy přípravu a rozeslání elektronických formulářů, sběr odpovědí a jejich evidenci. Protože se data podle zákona poskytují anonymizovaná nebo pseudonymizovaná, uplatní se tato kategorie v praxi jen výjimečně.</p>
+      </gov-stepper-item>
+
+      <gov-stepper-item color="primary" prefix="5">
+        <span slot="prefix">5</span>
+        <p slot="headline">Bezpečné zpracovatelské prostředí</p>
+        <p slot="content">Využije se tam, kde není vhodné nebo bezpečné předat data žadateli přímo. S daty pracujete v kontrolovaném prostředí poskytovatele a provádíte v něm své analýzy, aniž byste získali neomezenou kopii datové sady. Náklady zahrnují provoz infrastruktury, zabezpečení přístupu, monitoring, auditní záznamy a aplikační podporu.</p>
+      </gov-stepper-item>
+    </gov-stepper>
+  </section>
+
+  <section class="gov-block" aria-labelledby="nadpis3">
+    <h2 id="nadpis3">Sazby pro specialisty</h2>
+
+    <p>Většinu úkonů v uvedených kategoriích tvoří práce odborných pracovníků. Cena se vypočítá jako hodinová sazba příslušné pracovní role vynásobená skutečně odpracovaným časem, přičemž se účtuje každá započatá hodina.</p>
+
+    <p>Každý správce dat zveřejňuje svůj sazebník ve struktuře stanovené vyhláškou na svých internetových stránkách. Hodinové sazby se stanovují pro tyto tři role:</p>
+
+    <ul>
+      <li>odborný nebo výkonný pracovník,</li>
+      <li>odborný pracovník v oblasti IT,</li>
+      <li>odborný pracovník v oblasti ochrany osobních údajů.</li>
+    </ul>
+  </section>
+
+    </main>
+  </gov-layout-column>
+
+</gov-layout>
+</gov-container>

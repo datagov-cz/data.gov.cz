@@ -13,13 +13,17 @@ lang: cs
     gov-stepper p {
     margin-top: 0;
     }
+
+    gov-card .gov-card__header:empty {
+  display: none;
+}
 </style>
 
 
 
 <gov-container id="main">
 <gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
-  <h2 slot="headline" style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
+  <h2 style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
    <gov-spacer size="m"></gov-spacer>
   <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
 </gov-banner>
@@ -66,6 +70,9 @@ lang: cs
         <p>Podání řádné žádosti o řízený přístup vyžaduje důkladnou přípravu podkladů i úhradu správního poplatku. Institut předběžné informace proto slouží jako bezpečný mezikrok, ve kterém si svůj záměr nanečisto ověříte ještě před zahájením samotného řízení.</p>
 
         <p>Získáte tak jistotu, zda lze požadovaná data zpřístupnit a jaké podmínky budete muset splnit, aniž byste riskovali zamítnutí zpoplatněné žádosti nebo zbytečnou administrativní zátěž.</p>
+        <gov-spacer size="m"></gov-spacer>
+        <gov-button href="/řízený-přístup/předběžná-informace/" color="primary" size="m" type="solid">Předběžná informace</gov-button>
+
       </gov-card>
 
       <gov-spacer size="m"></gov-spacer>
@@ -86,21 +93,24 @@ lang: cs
         <h3 style="margin-top: 0;">Jak o předběžnou informaci požádat</h3>
 
         <gov-stepper size="m">
-
           <gov-stepper-item color="primary">
-            <p slot="content">Žádost podáváte přes Národní katalog dat vždy k Digitální a informační agentuře (DIA).</p>
+            <span slot="prefix">1</span>
+            <p slot="headline">Žádost podáváte přes Národní katalog dat vždy k Digitální a informační agentuře (DIA).</p>
           </gov-stepper-item>
 
           <gov-stepper-item color="primary">
-            <p slot="content">DIA žádost vyřídí sama, nebo ji postoupí příslušnému správci dat či specializovanému příslušnému subjektu.</p>
+            <span slot="prefix">2</span>
+            <p slot="headline">DIA žádost vyřídí sama, nebo ji postoupí příslušnému správci dat či specializovanému příslušnému subjektu.</p>
           </gov-stepper-item>
 
           <gov-stepper-item color="primary">
-            <p slot="content">Popište požadovaná data a zdrojové informační systémy, uveďte účel svého záměru a formulujte konkrétní dotazy na úřad.</p>
+            <span slot="prefix">3</span>
+            <p slot="headline">Popište požadovaná data a zdrojové informační systémy, uveďte účel svého záměru a formulujte konkrétní dotazy na úřad.</p>
           </gov-stepper-item>
 
           <gov-stepper-item color="primary">
-            <p slot="content">V této fázi ještě nedokládáte projekt využití dat ani doklady o odborné způsobilosti.</p>
+            <span slot="prefix">4</span>
+            <p slot="headline">V této fázi ještě nedokládáte projekt využití dat ani doklady o odborné způsobilosti.</p>
           </gov-stepper-item>
         </gov-stepper>
       </gov-card>
@@ -113,6 +123,10 @@ lang: cs
         <p>Možnost požádat o předběžnou informaci upravuje zákon č. 60/2026 Sb., o správě dat a o řízeném přístupu k datům, v návaznosti na § 139 správního řádu (zákon č. 500/2004 Sb.). Poskytnutí předběžné informace nepodléhá správnímu poplatku a příslušný úřad vám odpoví písemně do 30 dnů od doručení žádosti.</p>
 
         <p>Ačkoliv předběžná informace není formálním rozhodnutím, kterým by vám úřad data rovnou zpřístupnil, poskytuje vám důležitou právní jistotu. Pokud následně podáte řádnou žádost o řízený přístup, je úřad při jejím posuzování vázán hledisky a podmínkami, které vám v předběžné informaci sdělil. Tato závaznost trvá po dobu uvedenou v odpovědi, pokud mezitím nedojde ke změně právních předpisů nebo rozhodných okolností.</p>
+       
+        <gov-spacer size="m"></gov-spacer>
+       
+        <gov-button href="/řízený-přístup/předběžná-informace/" color="primary" size="m" type="solid">Předběžná informace</gov-button>
       </gov-card>
     </main>
   </gov-layout-column>

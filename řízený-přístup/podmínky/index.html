@@ -13,16 +13,20 @@ lang: cs
     gov-stepper p {
     margin-top: 0;
     }
+
+    gov-card .gov-card__header:empty {
+  display: none;
+}
 </style>
 
 
 
 <gov-container id="main">
-  <gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
-    <h2 slot="headline" style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
-    <gov-spacer size="m"></gov-spacer>
-    <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
-  </gov-banner>
+<gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
+  <h2 style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
+   <gov-spacer size="m"></gov-spacer>
+  <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
+</gov-banner>
 
   <gov-spacer size="m"></gov-spacer>
 
@@ -79,6 +83,8 @@ lang: cs
         <h3 style="margin-top: 0;">Kdo může přístup získat a k jakému účelu</h3>
           <p>O řízený přístup může požádat fyzická nebo právnická osoba, která prokáže, že data využije pro jeden ze tří zákonem vymezených účelů. Těmito účely jsou:</p>
 
+          <gov-spacer size="s"></gov-spacer>          
+
           <gov-stepper size="m">
             <gov-stepper-item color="primary">
               <p slot="headline">Vědecký výzkum</p>
@@ -100,6 +106,8 @@ lang: cs
         <gov-card>
         <h3 style="margin-top: 0;">Zákonné podmínky</h3>
           <p>Aby úřad vaší žádosti vyhověl, musíte splnit všechny podmínky stanovené zákonem. Projděte si před podáním žádosti následujících šest kontrolních kroků – pokud kterákoli podmínka chybí, úřad žádost zamítne.</p>
+
+          <gov-spacer size="s"></gov-spacer>          
 
           <gov-stepper size="m">
             <gov-stepper-item color="primary" prefix="1">
@@ -148,6 +156,8 @@ lang: cs
         <gov-card>
         <h3 style="margin-top: 0;">Co přes řízený přístup získat nelze</h3>
           <p>Řízený přístup se nevztahuje na všechna data veřejné správy. Než podáte žádost, ověřte si, zda požadované údaje nespadají do některé ze tří oblastí zákonných výluk.</p>
+
+          <gov-spacer size="s"></gov-spacer>          
 
           <gov-stepper size="m">
             <gov-stepper-item color="primary" prefix="1">
@@ -201,6 +211,8 @@ lang: cs
         <h3 style="margin-top: 0;">Formy zpřístupnění dat</h3>
           <p>Podobu, v jaké se k datům dostanete, určí úřad v rozhodnutí podle citlivosti údajů a povahy vašeho záměru. Zákon zná čtyři formy zpřístupnění, přičemž úřad vždy zvolí tu nejméně invazivní variantu, která ještě umožní naplnit váš účel.</p>
 
+          <gov-spacer size="s"></gov-spacer>          
+
           <gov-stepper size="m">
             <gov-stepper-item color="primary">
               <p slot="headline">Anonymizované datové sady</p>
@@ -227,9 +239,11 @@ lang: cs
         <gov-spacer size="m"></gov-spacer>        
 
         <gov-card>
-        <h3 style="margin-top: 0;">Popis záměru využití dat</h3>
-          <p>Projekt využití dat je klíčovou přílohou vaší žádosti. Právě na jeho základě úřad posuzuje, zda má váš záměr zákonný účel, zda je technicky proveditelný a zda jsou chráněné údaje v bezpečí.</p>
+        <h3 style="margin-top: 0;">Projekt využití dat</h3>
+          <p>Projekt popisuje záměr využití dat je klíčovou přílohou  žádosti. Právě na jeho základě úřad posuzuje, zda má váš záměr zákonný účel, zda je technicky proveditelný a zda jsou chráněné údaje v bezpečí.</p>
 
+          <gov-spacer size="s"></gov-spacer>   
+          
           <gov-stepper size="m">
             <gov-stepper-item color="primary">
               <p slot="headline">Vymezení požadovaných dat</p>
@@ -284,6 +298,8 @@ lang: cs
           <gov-button href="" color="primary" size="m" type="solid">Žádost o řízený přístup</gov-button>
         </gov-card>
 
+        <gov-spacer size="m"></gov-spacer>
+
         <gov-card>
           <h3 style="margin-top: 0;">Posouzení žádosti, úhrada nákladů a rozhodnutí</h3>
 
@@ -303,6 +319,7 @@ lang: cs
           <h3 style="margin-top: 0;">Příslušné subjekty</h3>
           <p>Ačkoliv žádost podáváte vždy k DIA, o jejím vyřízení rozhoduje konkrétní orgán podle povahy požadovaných dat. Sama DIA rozhoduje v případech, kdy žádost vyžaduje propojení dat od více různých správců. Ve většině ostatních případů DIA žádost po kontrole formálních náležitostí postoupí buď přímo příslušnému správci dat, nebo jednomu ze čtyř specializovaných příslušných subjektů, které zákon určil pro klíčové datové oblasti veřejné správy.</p>
 
+        <gov-spacer size="m"></gov-spacer>          
 
           <gov-accordion-item size="m">
             <h3 slot="label">Ministerstvo práce a sociálních věcí</h3>

@@ -13,15 +13,19 @@ lang: cs
     gov-stepper p {
     margin-top: 0;
     }
+
+    gov-card .gov-card__header:empty {
+  display: none;
+}
 </style>
 
 
 <gov-container id="main">
-  <gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
-    <h2 slot="headline" style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
-    <gov-spacer size="m"></gov-spacer>
-    <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
-  </gov-banner>
+<gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
+  <h2 style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
+   <gov-spacer size="m"></gov-spacer>
+  <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
+</gov-banner>
 
   <gov-spacer size="m"></gov-spacer>
 
@@ -74,8 +78,8 @@ lang: cs
         <h3 style="margin-top: 0;">Dvě složky platby</h3>
 
           <p>Celková platba za vyřízení řízeného přístupu se skládá ze dvou částí, které hradíte v různých fázích řízení:</p>
-
-          <gov-stepper size="l">
+          <gov-spacer size="s"></gov-spacer>
+          <gov-stepper size="m">
             <gov-stepper-item color="primary" prefix="1">
               <span slot="prefix">1</span>
               <p slot="headline">Správní poplatek 3 000 Kč</p>
@@ -97,7 +101,9 @@ lang: cs
 
           <p>Připravovaná prováděcí vyhláška člení uznatelné náklady do pěti kategorií, které slouží jako vzor pro stanovení sazebníků u všech správců dat:</p>
 
-          <gov-stepper size="l">
+          <gov-spacer size="s"></gov-spacer>          
+          
+          <gov-stepper size="m">
             <gov-stepper-item color="primary" prefix="1">
               <span slot="prefix">1</span>
               <p slot="headline">Rozmnožování, poskytování a šíření dat</p>

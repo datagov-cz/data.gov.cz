@@ -13,15 +13,19 @@ lang: cs
     gov-stepper p {
     margin-top: 0;
     }
+
+    gov-card .gov-card__header:empty {
+  display: none;
+}
 </style>
 
 
 <gov-container id="main">
-  <gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
-    <h2 slot="headline" style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
-    <gov-spacer size="m"></gov-spacer>
-    <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
-  </gov-banner>
+<gov-banner headline="Řízený přístup k datům veřejné správy" size="M" background="waves" foreground="icon" icon="components/shield">
+  <h2 style="font-weight: bold; margin-top: 0;">Bezpečný přístup k chráněným datům pro vědecký výzkum, kontrolu veřejné správy nebo vzdělávání.</h2>
+   <gov-spacer size="m"></gov-spacer>
+  <gov-button color="secondary" size="m" type="solid" slot="button">Služba bude zpřístupněna od 1. 1. 2028</gov-button>
+</gov-banner>
 
   <gov-spacer size="m"></gov-spacer>
 
@@ -103,6 +107,9 @@ lang: cs
             <li><strong>Zavedení správního poplatku (část druhá):</strong> Novelizuje zákon o správních poplatcích a zavádí poplatek <strong>3 000 Kč</strong> za přijetí žádosti o povolení řízeného přístupu.</li>
           </ul>
         </gov-card>
+
+
+        <gov-spacer size="m"></gov-spacer>
 
         
 
